@@ -1,0 +1,13 @@
+/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.Domain/bin/Debug/net8.0/CoreV2.Domain.deps.json
+/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.Domain/bin/Debug/net8.0/CoreV2.Domain.dll
+/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.Domain/bin/Debug/net8.0/CoreV2.Domain.pdb
+/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.Domain/obj/Debug/net8.0/CoreV2.Domain.csproj.AssemblyReference.cache
+/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.Domain/obj/Debug/net8.0/CoreV2.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.Domain/obj/Debug/net8.0/CoreV2.Domain.AssemblyInfoInputs.cache
+/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.Domain/obj/Debug/net8.0/CoreV2.Domain.AssemblyInfo.cs
+/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.Domain/obj/Debug/net8.0/CoreV2.Domain.csproj.CoreCompileInputs.cache
+/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.Domain/obj/Debug/net8.0/CoreV2.Domain.sourcelink.json
+/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.Domain/obj/Debug/net8.0/CoreV2.Domain.dll
+/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.Domain/obj/Debug/net8.0/refint/CoreV2.Domain.dll
+/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.Domain/obj/Debug/net8.0/CoreV2.Domain.pdb
+/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.Domain/obj/Debug/net8.0/ref/CoreV2.Domain.dll

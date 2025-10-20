@@ -1,0 +1,113 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Helpers\" />
+    <None Remove="Features\" />
+    <None Remove="Features\Auth\" />
+    <None Remove="Features\Auth\Commands\" />
+    <None Remove="Features\Auth\Queries\" />
+    <None Remove="Features\Auth\Profiles\" />
+    <None Remove="Services\" />
+    <None Remove="Repositories\" />
+    <None Remove="Repositories\Base\" />
+    <None Remove="Features\Auth\Extensions\" />
+    <None Remove="Features\Account\" />
+    <None Remove="Features\Account\Profiles\" />
+    <None Remove="Features\Account\Commands\" />
+    <None Remove="Features\Account\Queries\" />
+    <None Remove="Features\Auth\Events\" />
+    <None Remove="Features\Media\" />
+    <None Remove="Features\Media\Commands\" />
+    <None Remove="Features\Media\Profiles\" />
+    <None Remove="Features\Folder\" />
+    <None Remove="Features\Folder\Commands\" />
+    <None Remove="Features\Folder\Queries\" />
+    <None Remove="Features\Folder\Profiles\" />
+    <None Remove="Features\Account\Events\" />
+    <None Remove="Features\Account\Extensions\" />
+    <None Remove="Features\Folder\Predicates\" />
+    <None Remove="Features\Media\Predicates\" />
+    <None Remove="Features\Invitation\" />
+    <None Remove="Features\Invitation\Commands\" />
+    <None Remove="Features\Invitation\Queries\" />
+    <None Remove="Features\Invitation\Profiles\" />
+    <None Remove="Features\Category\" />
+    <None Remove="Features\Language\" />
+    <None Remove="Features\Language\Commands\" />
+    <None Remove="Features\Language\Queries\" />
+    <None Remove="Features\Language\Profiles\" />
+    <None Remove="Features\Language\Predicates\" />
+    <None Remove="Features\Resource\" />
+    <None Remove="Features\Channel\" />
+    <None Remove="Extensions\" />
+    <None Remove="Features\Template\" />
+    <None Remove="Features\News\" />
+    <None Remove="Features\TemplateNews\" />
+    <None Remove="Features\Theme\" />
+    <None Remove="Features\Wordpress\" />
+    <None Remove="Features\N8N\" />
+    <None Remove="Features\N8N\Command\" />
+    <None Remove="Bridges\" />
+    <None Remove="Features\DefaultImage\" />
+    <None Remove="Behaviors\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Features\Country\Commands\" />
+    <Folder Include="Features\Member\Profiles\" />
+    <Folder Include="Features\Organization\Extensions\" />
+    <Folder Include="Helpers\" />
+    <Folder Include="Features\Auth\Queries\" />
+    <Folder Include="Features\Auth\Profiles\" />
+    <Folder Include="Repositories\Base\" />
+    <Folder Include="Features\Auth\Extensions\" />
+    <Folder Include="Features\Account\Profiles\" />
+    <Folder Include="Features\Account\Queries\" />
+    <Folder Include="Features\Auth\Events\" />
+    <Folder Include="Features\Media\" />
+    <Folder Include="Features\Media\Commands\" />
+    <Folder Include="Features\Media\Profiles\" />
+    <Folder Include="Features\Folder\" />
+    <Folder Include="Features\Folder\Commands\" />
+    <Folder Include="Features\Folder\Queries\" />
+    <Folder Include="Features\Folder\Profiles\" />
+    <Folder Include="Features\Account\Events\" />
+    <Folder Include="Features\Account\Extensions\" />
+    <Folder Include="Features\Folder\Predicates\" />
+    <Folder Include="Features\Media\Predicates\" />
+    <Folder Include="Features\Invitation\" />
+    <Folder Include="Features\Invitation\Commands\" />
+    <Folder Include="Features\Invitation\Queries\" />
+    <Folder Include="Features\Invitation\Profiles\" />
+    <Folder Include="Features\Language\" />
+    <Folder Include="Features\Language\Commands\" />
+    <Folder Include="Features\Language\Queries\" />
+    <Folder Include="Features\Language\Profiles\" />
+    <Folder Include="Features\Language\Predicates\" />
+    <Folder Include="Extensions\" />
+    <Folder Include="Features\N8N\" />
+    <Folder Include="Features\N8N\Command\" />
+    <Folder Include="Bridges\" />
+    <Folder Include="Behaviors\" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CoreV2.Domain\CoreV2.Domain.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="13.0.1" />
+    <PackageReference Include="Dapper" Version="2.1.35" />
+    <PackageReference Include="Hangfire.AspNetCore" Version="1.8.14" />
+    <PackageReference Include="Hangfire.Core" Version="1.8.14" />
+    <PackageReference Include="Markdig" Version="0.40.0" />
+    <PackageReference Include="MediatR" Version="12.4.1" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.10" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="8.0.10" />
+    <PackageReference Include="RazorEngineCore" Version="2024.4.1" />
+    <PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="8.1.2" />
+  </ItemGroup>
+</Project>

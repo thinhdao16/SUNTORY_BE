@@ -1,0 +1,67 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 25.0.1706.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Application", "Application", "{A96ACE1A-D3EC-4F52-B095-F41DCE73B80C}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{EFCBFF29-76A5-43F9-999B-0D62926ECFCE}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Presentation", "Presentation", "{28F18689-4FF0-43E6-8B7F-9921282F599B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CoreV2.MVC", "CoreV2.MVC\CoreV2.MVC.csproj", "{00875736-008B-42FD-9162-C3919C4A6E91}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CoreV2.Infrastructure", "CoreV2.Infrastructure\CoreV2.Infrastructure.csproj", "{6B9E659E-1DA5-4F70-A230-3985C8DB4285}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CoreV2.Persistence", "CoreV2.Persistence\CoreV2.Persistence.csproj", "{0948C5EA-73DA-402A-B281-4AE847B7944C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CoreV2.Application", "CoreV2.Application\CoreV2.Application.csproj", "{60A39F17-8E8E-4346-AA69-71705D3933BD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CoreV2.Domain", "CoreV2.Domain\CoreV2.Domain.csproj", "{2B07B3E1-CBA0-437D-83AA-46F8D115B822}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{00875736-008B-42FD-9162-C3919C4A6E91}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{00875736-008B-42FD-9162-C3919C4A6E91}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{00875736-008B-42FD-9162-C3919C4A6E91}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{00875736-008B-42FD-9162-C3919C4A6E91}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ADDF9345-2977-40B3-9B27-63C53160BA0A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ADDF9345-2977-40B3-9B27-63C53160BA0A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ADDF9345-2977-40B3-9B27-63C53160BA0A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ADDF9345-2977-40B3-9B27-63C53160BA0A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6B9E659E-1DA5-4F70-A230-3985C8DB4285}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6B9E659E-1DA5-4F70-A230-3985C8DB4285}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6B9E659E-1DA5-4F70-A230-3985C8DB4285}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6B9E659E-1DA5-4F70-A230-3985C8DB4285}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0948C5EA-73DA-402A-B281-4AE847B7944C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0948C5EA-73DA-402A-B281-4AE847B7944C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0948C5EA-73DA-402A-B281-4AE847B7944C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0948C5EA-73DA-402A-B281-4AE847B7944C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{60A39F17-8E8E-4346-AA69-71705D3933BD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{60A39F17-8E8E-4346-AA69-71705D3933BD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{60A39F17-8E8E-4346-AA69-71705D3933BD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{60A39F17-8E8E-4346-AA69-71705D3933BD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2B07B3E1-CBA0-437D-83AA-46F8D115B822}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2B07B3E1-CBA0-437D-83AA-46F8D115B822}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2B07B3E1-CBA0-437D-83AA-46F8D115B822}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2B07B3E1-CBA0-437D-83AA-46F8D115B822}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {058B307B-1C56-4355-B4F7-43863B988060}
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{00875736-008B-42FD-9162-C3919C4A6E91} = {28F18689-4FF0-43E6-8B7F-9921282F599B}
+
+		{6B9E659E-1DA5-4F70-A230-3985C8DB4285} = {EFCBFF29-76A5-43F9-999B-0D62926ECFCE}
+		{0948C5EA-73DA-402A-B281-4AE847B7944C} = {EFCBFF29-76A5-43F9-999B-0D62926ECFCE}
+		{60A39F17-8E8E-4346-AA69-71705D3933BD} = {A96ACE1A-D3EC-4F52-B095-F41DCE73B80C}
+		{2B07B3E1-CBA0-437D-83AA-46F8D115B822} = {A96ACE1A-D3EC-4F52-B095-F41DCE73B80C}
+	EndGlobalSection
+EndGlobal

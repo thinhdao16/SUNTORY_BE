@@ -1,0 +1,176 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.Application/CoreV2.Application.csproj": {}
+  },
+  "projects": {
+    "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.Application/CoreV2.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.Application/CoreV2.Application.csproj",
+        "projectName": "CoreV2.Application",
+        "projectPath": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.Application/CoreV2.Application.csproj",
+        "packagesPath": "/home/thinh/.nuget/packages/",
+        "outputPath": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.Application/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/thinh/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.Domain/CoreV2.Domain.csproj": {
+                "projectPath": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.Domain/CoreV2.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "AutoMapper": {
+              "target": "Package",
+              "version": "[13.0.1, )"
+            },
+            "Dapper": {
+              "target": "Package",
+              "version": "[2.1.35, )"
+            },
+            "Hangfire.AspNetCore": {
+              "target": "Package",
+              "version": "[1.8.14, )"
+            },
+            "Hangfire.Core": {
+              "target": "Package",
+              "version": "[1.8.14, )"
+            },
+            "Markdig": {
+              "target": "Package",
+              "version": "[0.40.0, )"
+            },
+            "MediatR": {
+              "target": "Package",
+              "version": "[12.4.1, )"
+            },
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[8.0.10, )"
+            },
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.10, )"
+            },
+            "RazorEngineCore": {
+              "target": "Package",
+              "version": "[2024.4.1, )"
+            },
+            "System.IdentityModel.Tokens.Jwt": {
+              "target": "Package",
+              "version": "[8.1.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.413/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.Domain/CoreV2.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.Domain/CoreV2.Domain.csproj",
+        "projectName": "CoreV2.Domain",
+        "projectPath": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.Domain/CoreV2.Domain.csproj",
+        "packagesPath": "/home/thinh/.nuget/packages/",
+        "outputPath": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.Domain/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/thinh/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[7.1.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.413/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

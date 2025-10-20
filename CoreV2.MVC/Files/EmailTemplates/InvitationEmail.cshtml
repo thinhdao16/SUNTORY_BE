@@ -1,0 +1,91 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invitation to Join the Team</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        .email-container {
+            background-color: #ffffff;
+            max-width: 600px;
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .header {
+            text-align: center;
+            padding-bottom: 20px;
+        }
+
+            .header h1 {
+                color: #007BFF;
+            }
+
+        .message {
+            font-size: 16px;
+            line-height: 1.5;
+            text-align: center;
+        }
+
+        .accept-link {
+            display: inline-block;
+            padding: 10px 20px;
+            margin: 20px 0;
+            background-color: #28a745;
+            color: white !important;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 18px;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 20px;
+            color: #888;
+            font-size: 12px;
+        }
+
+            .footer a {
+                color: #007BFF;
+                text-decoration: none;
+            }
+
+            .footer p {
+                margin: 5px 0;
+            }
+    </style>
+</head>
+<body>
+    <div class="email-container">
+        <div class="header">
+            <h1>Invitation to Join the Team</h1>
+        </div>
+        <div class="message">
+            <p>Dear @Model?.ReceiverName,</p>
+            <p>We are excited to invite you to join our team at <b>@Model?.OrganizationName</b>. Your skills and experience would be a valuable addition to our group.</p>
+        </div>
+        <div class="message" style="text-align: center;">
+            <a href="@Model?.AcceptLink" class="accept-link">Accept Invitation</a>
+        </div>
+        <div class="message">
+            <p>If the button above does not work, copy and paste the following link into your browser:</p>
+            <p><a href="@Model?.AcceptLink">@Model?.AcceptLink</a></p>
+            <p>If you have any questions, feel free to reach out to us. We look forward to welcoming you!</p>
+        </div>
+        <div class="footer">
+            <p>&copy; 2024 @Model?.BrandName. All rights reserved.</p>
+            <p>Contact us: <a href="mailto:@Model?.BrandEmail">@Model?.BrandEmail</a></p>
+        </div>
+    </div>
+</body>
+</html>

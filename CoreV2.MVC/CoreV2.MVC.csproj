@@ -1,0 +1,69 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <PropertyGroup Condition=" '$(RunConfiguration)' == 'https' " />
+  <PropertyGroup Condition=" '$(RunConfiguration)' == 'http' " />
+  <ItemGroup>
+    <ProjectReference Include="..\CoreV2.Application\CoreV2.Application.csproj">
+      <GlobalPropertiesToRemove></GlobalPropertiesToRemove>
+    </ProjectReference>
+    <ProjectReference Include="..\CoreV2.Infrastructure\CoreV2.Infrastructure.csproj">
+      <GlobalPropertiesToRemove></GlobalPropertiesToRemove>
+    </ProjectReference>
+    <ProjectReference Include="..\CoreV2.Persistence\CoreV2.Persistence.csproj">
+      <GlobalPropertiesToRemove></GlobalPropertiesToRemove>
+    </ProjectReference>
+    <ProjectReference Include="..\CoreV2.Domain\CoreV2.Domain.csproj">
+      <GlobalPropertiesToRemove></GlobalPropertiesToRemove>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Asp.Versioning.Http" Version="8.1.0" />
+    <PackageReference Include="Asp.Versioning.Mvc" Version="8.1.0" />
+    <PackageReference Include="Asp.Versioning.Mvc.ApiExplorer" Version="8.1.0" />
+    <PackageReference Include="MediatR" Version="12.4.1" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.10" />
+    <PackageReference Include="Microsoft.AspNetCore.SignalR" Version="1.2.0" />
+    <PackageReference Include="Serilog.AspNetCore" Version="8.0.3" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="7.1.0" />
+    <PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="8.1.2" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Remove="Api\" />
+    <None Remove="Middlewares\" />
+    <None Remove="Files\" />
+    <None Remove="Files\EmailTemplates\" />
+    <None Remove="DTOs\" />
+    <None Remove="DTOs\Auth\" />
+    <None Remove="Filters\" />
+    <None Remove="Attributes\" />
+    <None Remove="DTOs\Template\" />
+    <None Remove="Logs\" />
+    <None Remove="Files\DefaultImages\" />
+    <None Remove="DTOs\TemplateNews\" />
+    <None Remove="DTOs\News\" />
+    <None Remove="Profiles\" />
+    <None Remove="DTOs\Common\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Middlewares\" />
+    <Folder Include="Files\" />
+    <Folder Include="Files\EmailTemplates\" />
+    <Folder Include="Attributes\" />
+    <Folder Include="wwwroot\ht\" />
+    <Folder Include="Logs\" />
+    <Folder Include="DTOs\Common\" />
+    <Folder Include="wwwroot\ht\data\image\" />
+    <Folder Include="wwwroot\ht\data\image\avatar\" />
+    <Folder Include="wwwroot\ht\data\image\organization\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Remove="wwwroot\ht\" />
+    <Content Remove="real-config.json" />
+  </ItemGroup>
+</Project>

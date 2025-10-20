@@ -1,0 +1,62 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Entities\" />
+    <None Remove="Models\" />
+    <None Remove="Models\Common\" />
+    <None Remove="Constants\" />
+    <None Remove="Models\MailTool\" />
+    <None Remove="Models\Auth\" />
+    <None Remove="Models\Account\" />
+    <None Remove="Models\Media\" />
+    <None Remove="Models\Category\" />
+    <None Remove="Validations\" />
+    <None Remove="Validations\Common\" />
+    <None Remove="Models\Language\" />
+    <None Remove="Models\Resource\" />
+    <None Remove="Models\Channel\" />
+    <None Remove="Models\Template\" />
+    <None Remove="Models\News\" />
+    <None Remove="Models\TemplateNews\" />
+    <None Remove="Models\Theme\" />
+    <None Remove="Filters\" />
+    <None Remove="Filters\Category\" />
+    <None Remove="Filters\Channel\" />
+    <None Remove="Filters\News\" />
+    <None Remove="Filters\Resource\" />
+    <None Remove="Filters\Theme\" />
+    <None Remove="Filters\Template\" />
+    <None Remove="Models\Wordpress\" />
+    <None Remove="Models\N8N\" />
+    <None Remove="Filters\Wordpress\" />
+    <None Remove="Filters\TemplateNews\" />
+    <None Remove="Models\DefaultImage\" />
+    <None Remove="Filters\DefaultImage\" />
+    <None Remove="Filters\Media\" />
+    <None Remove="Filters\Folder\" />
+    <None Remove="Models\Invitation\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Entities\" />
+    <Folder Include="Constants\" />
+    <Folder Include="Models\MailTool\" />
+    <Folder Include="Models\Auth\" />
+    <Folder Include="Models\Account\" />
+    <Folder Include="Models\Media\" />
+    <Folder Include="Models\Folder\" />
+    <Folder Include="Models\Language\" />
+    <Folder Include="Models\N8N\" />
+    <Folder Include="Filters\Media\" />
+    <Folder Include="Filters\Folder\" />
+    <Folder Include="Models\Invitation\" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="7.1.0" />
+  </ItemGroup>
+</Project>

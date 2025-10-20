@@ -1,0 +1,206 @@
+2025-07-09 13:39:07.996 +07:00 [INF] DB tables already exist. Exit install
+2025-07-09 13:39:08.106 +07:00 [INF] Starting Hangfire Server using job storage: 'Server: 14.225.220.56@wayjet_system_hangfire'
+2025-07-09 13:39:08.107 +07:00 [INF] Using the following options for SQL Server job storage:
+2025-07-09 13:39:08.107 +07:00 [INF]     Queue poll interval: 00:00:15.
+2025-07-09 13:39:08.107 +07:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 1
+    Listening queues: 'llm_queue'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-07-09 13:39:08.111 +07:00 [INF] Starting Hangfire Server using job storage: 'Server: 14.225.220.56@wayjet_system_hangfire'
+2025-07-09 13:39:08.111 +07:00 [INF] Using the following options for SQL Server job storage:
+2025-07-09 13:39:08.111 +07:00 [INF]     Queue poll interval: 00:00:15.
+2025-07-09 13:39:08.111 +07:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 2
+    Listening queues: 'email_queue'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-07-09 13:39:08.111 +07:00 [INF] Starting Hangfire Server using job storage: 'Server: 14.225.220.56@wayjet_system_hangfire'
+2025-07-09 13:39:08.111 +07:00 [INF] Using the following options for SQL Server job storage:
+2025-07-09 13:39:08.111 +07:00 [INF]     Queue poll interval: 00:00:15.
+2025-07-09 13:39:08.111 +07:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 5
+    Listening queues: 'sync_queue'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-07-09 13:39:08.112 +07:00 [INF] Starting Hangfire Server using job storage: 'Server: 14.225.220.56@wayjet_system_hangfire'
+2025-07-09 13:39:08.112 +07:00 [INF] Using the following options for SQL Server job storage:
+2025-07-09 13:39:08.112 +07:00 [INF]     Queue poll interval: 00:00:15.
+2025-07-09 13:39:08.112 +07:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 5
+    Listening queues: 'function_queue'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-07-09 13:39:08.180 +07:00 [INF] Server thinh-modern-15-h-c13m:86735:fab707a9 successfully announced in 66.1173 ms
+2025-07-09 13:39:08.181 +07:00 [INF] Server thinh-modern-15-h-c13m:86735:fab707a9 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-07-09 13:39:08.184 +07:00 [INF] Server thinh-modern-15-h-c13m:86735:fab707a9 all the dispatchers started
+2025-07-09 13:39:08.202 +07:00 [INF] Server thinh-modern-15-h-c13m:86735:b544bd83 successfully announced in 89.0143 ms
+2025-07-09 13:39:08.202 +07:00 [INF] Server thinh-modern-15-h-c13m:86735:3860add8 successfully announced in 88.9117 ms
+2025-07-09 13:39:08.202 +07:00 [INF] Server thinh-modern-15-h-c13m:86735:f68ee81a successfully announced in 88.8874 ms
+2025-07-09 13:39:08.203 +07:00 [INF] Server thinh-modern-15-h-c13m:86735:3860add8 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-07-09 13:39:08.203 +07:00 [INF] Server thinh-modern-15-h-c13m:86735:b544bd83 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-07-09 13:39:08.203 +07:00 [INF] Server thinh-modern-15-h-c13m:86735:f68ee81a is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-07-09 13:39:08.205 +07:00 [INF] Server thinh-modern-15-h-c13m:86735:3860add8 all the dispatchers started
+2025-07-09 13:39:08.205 +07:00 [INF] Server thinh-modern-15-h-c13m:86735:f68ee81a all the dispatchers started
+2025-07-09 13:39:08.206 +07:00 [INF] Server thinh-modern-15-h-c13m:86735:b544bd83 all the dispatchers started
+2025-07-09 13:39:26.911 +07:00 [INF] HTTP GET /swagger/index.html responded 200 in 41.2542 ms
+2025-07-09 13:39:26.929 +07:00 [INF] HTTP GET /swagger/swagger-ui-bundle.js responded 200 in 9.7353 ms
+2025-07-09 13:39:26.929 +07:00 [INF] HTTP GET /swagger/swagger-ui.css responded 200 in 9.7407 ms
+2025-07-09 13:39:26.946 +07:00 [INF] HTTP GET /swagger/index.js responded 200 in 0.8030 ms
+2025-07-09 13:39:26.946 +07:00 [INF] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 200 in 1.4158 ms
+2025-07-09 13:39:27.223 +07:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 150.6837 ms
+2025-07-09 13:40:17.135 +07:00 [INF] Server thinh-modern-15-h-c13m:86735:f68ee81a caught stopping signal...
+2025-07-09 13:40:17.135 +07:00 [INF] Server thinh-modern-15-h-c13m:86735:3860add8 caught stopping signal...
+2025-07-09 13:40:17.135 +07:00 [INF] Server thinh-modern-15-h-c13m:86735:b544bd83 caught stopping signal...
+2025-07-09 13:40:17.135 +07:00 [INF] Server thinh-modern-15-h-c13m:86735:fab707a9 caught stopping signal...
+2025-07-09 13:40:17.137 +07:00 [INF] Server thinh-modern-15-h-c13m:86735:f68ee81a All dispatchers stopped
+2025-07-09 13:40:17.137 +07:00 [INF] Server thinh-modern-15-h-c13m:86735:3860add8 All dispatchers stopped
+2025-07-09 13:40:17.137 +07:00 [INF] Server thinh-modern-15-h-c13m:86735:b544bd83 All dispatchers stopped
+2025-07-09 13:40:17.137 +07:00 [INF] Server thinh-modern-15-h-c13m:86735:fab707a9 All dispatchers stopped
+2025-07-09 13:40:17.153 +07:00 [INF] Server thinh-modern-15-h-c13m:86735:fab707a9 successfully reported itself as stopped in 14.7352 ms
+2025-07-09 13:40:17.153 +07:00 [INF] Server thinh-modern-15-h-c13m:86735:f68ee81a successfully reported itself as stopped in 14.7374 ms
+2025-07-09 13:40:17.153 +07:00 [INF] Server thinh-modern-15-h-c13m:86735:fab707a9 has been stopped in total 17.8418 ms
+2025-07-09 13:40:17.153 +07:00 [INF] Server thinh-modern-15-h-c13m:86735:f68ee81a has been stopped in total 18.3549 ms
+2025-07-09 13:40:17.154 +07:00 [INF] Server thinh-modern-15-h-c13m:86735:3860add8 successfully reported itself as stopped in 15.823 ms
+2025-07-09 13:40:17.154 +07:00 [INF] Server thinh-modern-15-h-c13m:86735:b544bd83 successfully reported itself as stopped in 15.8683 ms
+2025-07-09 13:40:17.154 +07:00 [INF] Server thinh-modern-15-h-c13m:86735:3860add8 has been stopped in total 19.1264 ms
+2025-07-09 13:40:17.155 +07:00 [INF] Server thinh-modern-15-h-c13m:86735:b544bd83 has been stopped in total 19.0684 ms
+2025-07-09 13:45:45.150 +07:00 [INF] DB tables already exist. Exit install
+2025-07-09 13:45:45.244 +07:00 [INF] Starting Hangfire Server using job storage: 'Server: 14.225.220.56@wayjet_system_hangfire'
+2025-07-09 13:45:45.244 +07:00 [INF] Using the following options for SQL Server job storage:
+2025-07-09 13:45:45.244 +07:00 [INF]     Queue poll interval: 00:00:15.
+2025-07-09 13:45:45.245 +07:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 1
+    Listening queues: 'llm_queue'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-07-09 13:45:45.249 +07:00 [INF] Starting Hangfire Server using job storage: 'Server: 14.225.220.56@wayjet_system_hangfire'
+2025-07-09 13:45:45.249 +07:00 [INF] Using the following options for SQL Server job storage:
+2025-07-09 13:45:45.249 +07:00 [INF]     Queue poll interval: 00:00:15.
+2025-07-09 13:45:45.249 +07:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 2
+    Listening queues: 'email_queue'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-07-09 13:45:45.249 +07:00 [INF] Starting Hangfire Server using job storage: 'Server: 14.225.220.56@wayjet_system_hangfire'
+2025-07-09 13:45:45.249 +07:00 [INF] Using the following options for SQL Server job storage:
+2025-07-09 13:45:45.249 +07:00 [INF]     Queue poll interval: 00:00:15.
+2025-07-09 13:45:45.249 +07:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 5
+    Listening queues: 'sync_queue'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-07-09 13:45:45.250 +07:00 [INF] Starting Hangfire Server using job storage: 'Server: 14.225.220.56@wayjet_system_hangfire'
+2025-07-09 13:45:45.250 +07:00 [INF] Using the following options for SQL Server job storage:
+2025-07-09 13:45:45.250 +07:00 [INF]     Queue poll interval: 00:00:15.
+2025-07-09 13:45:45.250 +07:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 5
+    Listening queues: 'function_queue'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-07-09 13:45:45.319 +07:00 [INF] Server thinh-modern-15-h-c13m:89692:2caee151 successfully announced in 67.2568 ms
+2025-07-09 13:45:45.320 +07:00 [INF] Server thinh-modern-15-h-c13m:89692:2caee151 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-07-09 13:45:45.322 +07:00 [INF] Server thinh-modern-15-h-c13m:89692:2caee151 all the dispatchers started
+2025-07-09 13:45:45.327 +07:00 [INF] Server thinh-modern-15-h-c13m:89692:fb011d6e successfully announced in 75.8032 ms
+2025-07-09 13:45:45.327 +07:00 [INF] Server thinh-modern-15-h-c13m:89692:3ccac97d successfully announced in 75.6954 ms
+2025-07-09 13:45:45.327 +07:00 [INF] Server thinh-modern-15-h-c13m:89692:d68e0e5c successfully announced in 75.5948 ms
+2025-07-09 13:45:45.327 +07:00 [INF] Server thinh-modern-15-h-c13m:89692:fb011d6e is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-07-09 13:45:45.328 +07:00 [INF] Server thinh-modern-15-h-c13m:89692:3ccac97d is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-07-09 13:45:45.328 +07:00 [INF] Server thinh-modern-15-h-c13m:89692:d68e0e5c is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-07-09 13:45:45.330 +07:00 [INF] Server thinh-modern-15-h-c13m:89692:fb011d6e all the dispatchers started
+2025-07-09 13:45:45.330 +07:00 [INF] Server thinh-modern-15-h-c13m:89692:3ccac97d all the dispatchers started
+2025-07-09 13:45:45.331 +07:00 [INF] Server thinh-modern-15-h-c13m:89692:d68e0e5c all the dispatchers started
+2025-07-09 13:45:48.186 +07:00 [INF] HTTP GET /swagger/index.html responded 200 in 42.7504 ms
+2025-07-09 13:45:48.219 +07:00 [INF] HTTP GET /swagger/index.js responded 200 in 1.5034 ms
+2025-07-09 13:45:48.510 +07:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 160.5284 ms
+2025-07-09 13:45:56.406 +07:00 [INF] HTTP GET /api/v1/chat/history responded 401 in 14.1822 ms
+2025-07-09 13:46:17.038 +07:00 [WRN] The query uses the 'Distinct' operator after applying an ordering. If there are any row limiting operation used before 'Distinct' and after ordering then ordering will be used for it. Ordering(s) will be erased after 'Distinct' and results afterwards would be unordered.
+2025-07-09 13:46:17.040 +07:00 [WRN] The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+2025-07-09 13:46:17.344 +07:00 [INF] HTTP GET /api/v1/chat/history responded 200 in 934.6648 ms
+2025-07-09 13:53:36.149 +07:00 [INF] Server thinh-modern-15-h-c13m:89692:3ccac97d caught stopping signal...
+2025-07-09 13:53:36.149 +07:00 [INF] Server thinh-modern-15-h-c13m:89692:fb011d6e caught stopping signal...
+2025-07-09 13:53:36.149 +07:00 [INF] Server thinh-modern-15-h-c13m:89692:d68e0e5c caught stopping signal...
+2025-07-09 13:53:36.150 +07:00 [INF] Server thinh-modern-15-h-c13m:89692:2caee151 caught stopping signal...
+2025-07-09 13:53:36.152 +07:00 [INF] Server thinh-modern-15-h-c13m:89692:d68e0e5c All dispatchers stopped
+2025-07-09 13:53:36.152 +07:00 [INF] Server thinh-modern-15-h-c13m:89692:2caee151 All dispatchers stopped
+2025-07-09 13:53:36.152 +07:00 [INF] Server thinh-modern-15-h-c13m:89692:fb011d6e All dispatchers stopped
+2025-07-09 13:53:36.152 +07:00 [INF] Server thinh-modern-15-h-c13m:89692:3ccac97d All dispatchers stopped
+2025-07-09 13:53:36.167 +07:00 [INF] Server thinh-modern-15-h-c13m:89692:d68e0e5c successfully reported itself as stopped in 13.5184 ms
+2025-07-09 13:53:36.167 +07:00 [INF] Server thinh-modern-15-h-c13m:89692:d68e0e5c has been stopped in total 17.3486 ms
+2025-07-09 13:53:36.168 +07:00 [INF] Server thinh-modern-15-h-c13m:89692:fb011d6e successfully reported itself as stopped in 14.502 ms
+2025-07-09 13:53:36.168 +07:00 [INF] Server thinh-modern-15-h-c13m:89692:2caee151 successfully reported itself as stopped in 14.5332 ms
+2025-07-09 13:53:36.168 +07:00 [INF] Server thinh-modern-15-h-c13m:89692:fb011d6e has been stopped in total 18.4691 ms
+2025-07-09 13:53:36.168 +07:00 [INF] Server thinh-modern-15-h-c13m:89692:2caee151 has been stopped in total 18.2341 ms
+2025-07-09 13:53:36.168 +07:00 [INF] Server thinh-modern-15-h-c13m:89692:3ccac97d successfully reported itself as stopped in 14.5374 ms
+2025-07-09 13:53:36.168 +07:00 [INF] Server thinh-modern-15-h-c13m:89692:3ccac97d has been stopped in total 18.8307 ms
+2025-07-09 13:53:38.607 +07:00 [INF] DB tables already exist. Exit install
+2025-07-09 13:53:38.706 +07:00 [INF] Starting Hangfire Server using job storage: 'Server: 14.225.220.56@wayjet_system_hangfire'
+2025-07-09 13:53:38.706 +07:00 [INF] Using the following options for SQL Server job storage:
+2025-07-09 13:53:38.706 +07:00 [INF]     Queue poll interval: 00:00:15.
+2025-07-09 13:53:38.706 +07:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 1
+    Listening queues: 'llm_queue'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-07-09 13:53:38.711 +07:00 [INF] Starting Hangfire Server using job storage: 'Server: 14.225.220.56@wayjet_system_hangfire'
+2025-07-09 13:53:38.711 +07:00 [INF] Using the following options for SQL Server job storage:
+2025-07-09 13:53:38.711 +07:00 [INF]     Queue poll interval: 00:00:15.
+2025-07-09 13:53:38.711 +07:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 2
+    Listening queues: 'email_queue'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-07-09 13:53:38.712 +07:00 [INF] Starting Hangfire Server using job storage: 'Server: 14.225.220.56@wayjet_system_hangfire'
+2025-07-09 13:53:38.712 +07:00 [INF] Using the following options for SQL Server job storage:
+2025-07-09 13:53:38.712 +07:00 [INF]     Queue poll interval: 00:00:15.
+2025-07-09 13:53:38.712 +07:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 5
+    Listening queues: 'sync_queue'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-07-09 13:53:38.712 +07:00 [INF] Starting Hangfire Server using job storage: 'Server: 14.225.220.56@wayjet_system_hangfire'
+2025-07-09 13:53:38.712 +07:00 [INF] Using the following options for SQL Server job storage:
+2025-07-09 13:53:38.712 +07:00 [INF]     Queue poll interval: 00:00:15.
+2025-07-09 13:53:38.712 +07:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 5
+    Listening queues: 'function_queue'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-07-09 13:53:38.787 +07:00 [INF] Server thinh-modern-15-h-c13m:92441:adbf8330 successfully announced in 73.8385 ms
+2025-07-09 13:53:38.789 +07:00 [INF] Server thinh-modern-15-h-c13m:92441:adbf8330 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-07-09 13:53:38.791 +07:00 [INF] Server thinh-modern-15-h-c13m:92441:adbf8330 all the dispatchers started
+2025-07-09 13:53:38.797 +07:00 [INF] Server thinh-modern-15-h-c13m:92441:4245a0b5 successfully announced in 83.3571 ms
+2025-07-09 13:53:38.797 +07:00 [INF] Server thinh-modern-15-h-c13m:92441:f03b133a successfully announced in 83.4201 ms
+2025-07-09 13:53:38.797 +07:00 [INF] Server thinh-modern-15-h-c13m:92441:4245a0b5 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-07-09 13:53:38.797 +07:00 [INF] Server thinh-modern-15-h-c13m:92441:f03b133a is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-07-09 13:53:38.799 +07:00 [INF] Server thinh-modern-15-h-c13m:92441:4245a0b5 all the dispatchers started
+2025-07-09 13:53:38.800 +07:00 [INF] Server thinh-modern-15-h-c13m:92441:f03b133a all the dispatchers started
+2025-07-09 13:53:38.801 +07:00 [INF] Server thinh-modern-15-h-c13m:92441:ec101564 successfully announced in 87.8187 ms
+2025-07-09 13:53:38.802 +07:00 [INF] Server thinh-modern-15-h-c13m:92441:ec101564 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-07-09 13:53:38.802 +07:00 [INF] Server thinh-modern-15-h-c13m:92441:ec101564 all the dispatchers started
+2025-07-09 13:53:41.747 +07:00 [INF] HTTP GET /swagger/index.html responded 200 in 45.2757 ms
+2025-07-09 13:53:41.769 +07:00 [INF] HTTP GET /swagger/index.js responded 200 in 1.2821 ms
+2025-07-09 13:53:42.051 +07:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 178.2222 ms
+2025-07-09 13:53:49.562 +07:00 [INF] HTTP GET /api/v1/chat/history responded 401 in 15.5611 ms
+2025-07-09 13:54:00.708 +07:00 [WRN] The query uses the 'Distinct' operator after applying an ordering. If there are any row limiting operation used before 'Distinct' and after ordering then ordering will be used for it. Ordering(s) will be erased after 'Distinct' and results afterwards would be unordered.
+2025-07-09 13:54:01.929 +07:00 [INF] HTTP GET /api/v1/chat/history responded 200 in 1875.9378 ms
+2025-07-09 13:54:52.188 +07:00 [WRN] The query uses the 'Distinct' operator after applying an ordering. If there are any row limiting operation used before 'Distinct' and after ordering then ordering will be used for it. Ordering(s) will be erased after 'Distinct' and results afterwards would be unordered.
+2025-07-09 13:54:52.486 +07:00 [INF] HTTP GET /api/v1/chat/history responded 200 in 339.5432 ms
+2025-07-09 13:58:34.163 +07:00 [INF] HTTP GET /api/v1/chat/history responded 200 in 928.4717 ms
+2025-07-09 14:01:03.736 +07:00 [INF] HTTP GET /api/v1/chat/history responded 200 in 961.6761 ms
+2025-07-09 14:09:03.462 +07:00 [INF] Server thinh-modern-15-h-c13m:92441:adbf8330 caught stopping signal...
+2025-07-09 14:09:03.463 +07:00 [INF] Server thinh-modern-15-h-c13m:92441:4245a0b5 caught stopping signal...
+2025-07-09 14:09:03.463 +07:00 [INF] Server thinh-modern-15-h-c13m:92441:ec101564 caught stopping signal...
+2025-07-09 14:09:03.463 +07:00 [INF] Server thinh-modern-15-h-c13m:92441:f03b133a caught stopping signal...
+2025-07-09 14:09:03.465 +07:00 [INF] Server thinh-modern-15-h-c13m:92441:f03b133a All dispatchers stopped
+2025-07-09 14:09:03.465 +07:00 [INF] Server thinh-modern-15-h-c13m:92441:ec101564 All dispatchers stopped
+2025-07-09 14:09:03.465 +07:00 [INF] Server thinh-modern-15-h-c13m:92441:4245a0b5 All dispatchers stopped
+2025-07-09 14:09:03.465 +07:00 [INF] Server thinh-modern-15-h-c13m:92441:adbf8330 All dispatchers stopped
+2025-07-09 14:09:03.478 +07:00 [INF] Server thinh-modern-15-h-c13m:92441:ec101564 successfully reported itself as stopped in 12.4004 ms
+2025-07-09 14:09:03.479 +07:00 [INF] Server thinh-modern-15-h-c13m:92441:ec101564 has been stopped in total 15.4776 ms
+2025-07-09 14:09:03.479 +07:00 [INF] Server thinh-modern-15-h-c13m:92441:adbf8330 successfully reported itself as stopped in 13.5016 ms
+2025-07-09 14:09:03.479 +07:00 [INF] Server thinh-modern-15-h-c13m:92441:f03b133a successfully reported itself as stopped in 13.4907 ms
+2025-07-09 14:09:03.480 +07:00 [INF] Server thinh-modern-15-h-c13m:92441:adbf8330 has been stopped in total 17.263 ms
+2025-07-09 14:09:03.479 +07:00 [INF] Server thinh-modern-15-h-c13m:92441:4245a0b5 successfully reported itself as stopped in 13.5055 ms
+2025-07-09 14:09:03.480 +07:00 [INF] Server thinh-modern-15-h-c13m:92441:f03b133a has been stopped in total 16.4094 ms
+2025-07-09 14:09:03.480 +07:00 [INF] Server thinh-modern-15-h-c13m:92441:4245a0b5 has been stopped in total 16.7287 ms

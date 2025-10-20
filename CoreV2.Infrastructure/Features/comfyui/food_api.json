@@ -1,0 +1,327 @@
+{
+  "1": {
+    "inputs": {
+      "aggressive": true,
+      "latent": [
+        "7",
+        0
+      ]
+    },
+    "class_type": "FreeMemoryLatent",
+    "_meta": {
+      "title": "Free Memory (Latent)"
+    }
+  },
+  "2": {
+    "inputs": {
+      "guidance": 5,
+      "conditioning": [
+        "24",
+        0
+      ]
+    },
+    "class_type": "FluxGuidance",
+    "_meta": {
+      "title": "FluxGuidance"
+    }
+  },
+  "5": {
+    "inputs": {
+      "conditioning": [
+        "6",
+        0
+      ]
+    },
+    "class_type": "ConditioningZeroOut",
+    "_meta": {
+      "title": "ConditioningZeroOut"
+    }
+  },
+  "6": {
+    "inputs": {
+      "text": "",
+      "speak_and_recognation": {
+        "__value__": [
+          false,
+          true
+        ]
+      },
+      "clip": [
+        "28",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Prompt)"
+    }
+  },
+  "7": {
+    "inputs": {
+      "seed": 133701414347160,
+      "steps": 23,
+      "cfg": 1,
+      "sampler_name": "euler",
+      "scheduler": "normal",
+      "denoise": 1,
+      "model": [
+        "15",
+        0
+      ],
+      "positive": [
+        "2",
+        0
+      ],
+      "negative": [
+        "23",
+        0
+      ],
+      "latent_image": [
+        "20",
+        0
+      ]
+    },
+    "class_type": "KSampler",
+    "_meta": {
+      "title": "KSampler"
+    }
+  },
+  "8": {
+    "inputs": {
+      "max_shift": 1.15,
+      "base_shift": 0.5,
+      "width": 768,
+      "height": 768,
+      "model": [
+        "16",
+        0
+      ]
+    },
+    "class_type": "ModelSamplingFlux",
+    "_meta": {
+      "title": "ModelSamplingFlux"
+    }
+  },
+  "9": {
+    "inputs": {
+      "clip_name1": "clip_l.safetensors",
+      "clip_name2": "t5-v1_1-xxl-encoder-Q8_0.gguf",
+      "type": "flux"
+    },
+    "class_type": "DualCLIPLoaderGGUF",
+    "_meta": {
+      "title": "DualCLIPLoader (GGUF)"
+    }
+  },
+  "10": {
+    "inputs": {
+      "anything": [
+        "14",
+        0
+      ]
+    },
+    "class_type": "easy cleanGpuUsed",
+    "_meta": {
+      "title": "Clean VRAM Used"
+    }
+  },
+  "11": {
+    "inputs": {
+      "filename_prefix": "ComfyUI",
+      "images": [
+        "14",
+        0
+      ]
+    },
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "Save Image"
+    }
+  },
+  "12": {
+    "inputs": {
+      "lora_name": "Flux_Skin_Texture_Regulator_Pore_Details_Realistic_Portraits_V1.0.safetensors",
+      "strength_model": 0.4,
+      "strength_clip": 1,
+      "model": [
+        "27",
+        0
+      ],
+      "clip": [
+        "27",
+        1
+      ]
+    },
+    "class_type": "LoraLoader",
+    "_meta": {
+      "title": "Load LoRA (skin)"
+    }
+  },
+  "13": {
+    "inputs": {
+      "lora_name": "flux_turbo_alpha.safetensors",
+      "strength_model": 1,
+      "model": [
+        "12",
+        0
+      ]
+    },
+    "class_type": "LoraLoaderModelOnly",
+    "_meta": {
+      "title": "LoraLoaderModelOnly (Turbo 8 steps)"
+    }
+  },
+  "14": {
+    "inputs": {
+      "samples": [
+        "1",
+        0
+      ],
+      "vae": [
+        "19",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE Decode"
+    }
+  },
+  "15": {
+    "inputs": {
+      "aggressive": true,
+      "model": [
+        "13",
+        0
+      ]
+    },
+    "class_type": "FreeMemoryModel",
+    "_meta": {
+      "title": "Free Memory (Model)"
+    }
+  },
+  "16": {
+    "inputs": {
+      "unet_name": "(Production)majicflus_v1.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Load Diffusion Model"
+    }
+  },
+  "19": {
+    "inputs": {
+      "vae_name": "diffusion_pytorch_model.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE"
+    }
+  },
+  "20": {
+    "inputs": {
+      "width": [
+        "21",
+        0
+      ],
+      "height": [
+        "22",
+        0
+      ],
+      "batch_size": 1
+    },
+    "class_type": "EmptyLatentImage",
+    "_meta": {
+      "title": "Empty Latent Image"
+    }
+  },
+  "21": {
+    "inputs": {
+      "value": 1024
+    },
+    "class_type": "INTConstant",
+    "_meta": {
+      "title": "width"
+    }
+  },
+  "22": {
+    "inputs": {
+      "value": 1024
+    },
+    "class_type": "INTConstant",
+    "_meta": {
+      "title": "height"
+    }
+  },
+  "23": {
+    "inputs": {
+      "text": "bad-hands-5,BadHandsV5,EasyNegative,EasyNegativeV2,ng_deepnegative_v1_75t,worstquality,lowquality,(worstquality:2),(lowquality:2),(normalquality:2),lowres,watermark,badhands,missingfingers,extradigit,bad,nsfw,extra hands,extra hand,extra legs,extra leg, blurry, low quality, unappetizing, artificial looking, plastic texture, oversaturated, burnt, undercooked, messy presentation, dirty plates, poor lighting, grainy, distorted proportions\n",
+      "speak_and_recognation": {
+        "__value__": [
+          false,
+          true
+        ]
+      },
+      "clip": [
+        "28",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Prompt)"
+    }
+  },
+  "24": {
+    "inputs": {
+      "text": "A vibrant Chinese hot pot feast in a luxurious restaurant setting. A large round metal hot pot sits in the center of the table, divided into two sections: one side with fiery red Sichuan spicy broth bubbling with chili oil, dried red chilies, and Sichuan peppercorns, and the other side with a clear herbal mushroom broth. Surrounding the pot are beautifully arranged platters of thinly sliced marbled beef, fresh shrimp, enoki mushrooms, leafy greens, tofu cubes, lotus root slices, and fish balls. Small dipping bowls filled with sesame sauce, chili oil, and soy sauce. Elegant chopsticks, steam rising from the pot, warm ambient lighting, and traditional Chinese decor in the background. Ultra-realistic food photography, 8K resolution, high contrast, cinematic composition.\n",
+      "speak_and_recognation": {
+        "__value__": [
+          false,
+          true
+        ]
+      },
+      "clip": [
+        "28",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Prompt)"
+    }
+  },
+  "27": {
+    "inputs": {
+      "lora_name": "Food_Photography_Art_Flux_v1_0.safetensors",
+      "strength_model": 0.8000000000000002,
+      "strength_clip": 1,
+      "model": [
+        "8",
+        0
+      ],
+      "clip": [
+        "9",
+        0
+      ]
+    },
+    "class_type": "LoraLoader",
+    "_meta": {
+      "title": "Load LoRA"
+    }
+  },
+  "28": {
+    "inputs": {
+      "aggressive": true,
+      "clip": [
+        "12",
+        1
+      ]
+    },
+    "class_type": "FreeMemoryCLIP",
+    "_meta": {
+      "title": "Free Memory (CLIP)"
+    }
+  }
+}

@@ -1,0 +1,706 @@
+2025-07-14 11:12:21.186 +07:00 [INF] DB tables already exist. Exit install
+2025-07-14 11:12:21.305 +07:00 [INF] Starting Hangfire Server using job storage: 'Server: 14.225.220.56@wayjet_system_hangfire'
+2025-07-14 11:12:21.305 +07:00 [INF] Using the following options for SQL Server job storage:
+2025-07-14 11:12:21.305 +07:00 [INF]     Queue poll interval: 00:00:15.
+2025-07-14 11:12:21.306 +07:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 1
+    Listening queues: 'llm_queue'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-07-14 11:12:21.311 +07:00 [INF] Starting Hangfire Server using job storage: 'Server: 14.225.220.56@wayjet_system_hangfire'
+2025-07-14 11:12:21.312 +07:00 [INF] Using the following options for SQL Server job storage:
+2025-07-14 11:12:21.312 +07:00 [INF]     Queue poll interval: 00:00:15.
+2025-07-14 11:12:21.312 +07:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 2
+    Listening queues: 'email_queue'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-07-14 11:12:21.312 +07:00 [INF] Starting Hangfire Server using job storage: 'Server: 14.225.220.56@wayjet_system_hangfire'
+2025-07-14 11:12:21.312 +07:00 [INF] Using the following options for SQL Server job storage:
+2025-07-14 11:12:21.312 +07:00 [INF]     Queue poll interval: 00:00:15.
+2025-07-14 11:12:21.312 +07:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 5
+    Listening queues: 'sync_queue'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-07-14 11:12:21.313 +07:00 [INF] Starting Hangfire Server using job storage: 'Server: 14.225.220.56@wayjet_system_hangfire'
+2025-07-14 11:12:21.313 +07:00 [INF] Using the following options for SQL Server job storage:
+2025-07-14 11:12:21.313 +07:00 [INF]     Queue poll interval: 00:00:15.
+2025-07-14 11:12:21.313 +07:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 5
+    Listening queues: 'function_queue'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-07-14 11:12:21.403 +07:00 [INF] Server thinh-modern-15-h-c13m:263167:e7f5a555 successfully announced in 88.5596 ms
+2025-07-14 11:12:21.404 +07:00 [INF] Server thinh-modern-15-h-c13m:263167:0d946af2 successfully announced in 89.2765 ms
+2025-07-14 11:12:21.405 +07:00 [INF] Server thinh-modern-15-h-c13m:263167:2b989a1c successfully announced in 89.9552 ms
+2025-07-14 11:12:21.405 +07:00 [INF] Server thinh-modern-15-h-c13m:263167:61880991 successfully announced in 90.0195 ms
+2025-07-14 11:12:21.406 +07:00 [INF] Server thinh-modern-15-h-c13m:263167:2b989a1c is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-07-14 11:12:21.406 +07:00 [INF] Server thinh-modern-15-h-c13m:263167:61880991 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-07-14 11:12:21.406 +07:00 [INF] Server thinh-modern-15-h-c13m:263167:e7f5a555 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-07-14 11:12:21.406 +07:00 [INF] Server thinh-modern-15-h-c13m:263167:0d946af2 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-07-14 11:12:21.409 +07:00 [INF] Server thinh-modern-15-h-c13m:263167:2b989a1c all the dispatchers started
+2025-07-14 11:12:21.410 +07:00 [INF] Server thinh-modern-15-h-c13m:263167:e7f5a555 all the dispatchers started
+2025-07-14 11:12:21.411 +07:00 [INF] Server thinh-modern-15-h-c13m:263167:61880991 all the dispatchers started
+2025-07-14 11:12:21.411 +07:00 [INF] Server thinh-modern-15-h-c13m:263167:0d946af2 all the dispatchers started
+2025-07-14 11:12:32.129 +07:00 [INF] HTTP GET /swagger/index.html responded 200 in 41.5420 ms
+2025-07-14 11:12:32.141 +07:00 [INF] HTTP GET /swagger/index.css responded 304 in 3.2677 ms
+2025-07-14 11:12:32.150 +07:00 [INF] HTTP GET /swagger/swagger-ui-bundle.js responded 200 in 11.6671 ms
+2025-07-14 11:12:32.150 +07:00 [INF] HTTP GET /swagger/swagger-ui.css responded 200 in 11.6406 ms
+2025-07-14 11:12:32.159 +07:00 [INF] HTTP GET /swagger/index.js responded 200 in 0.7980 ms
+2025-07-14 11:12:32.159 +07:00 [INF] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 200 in 1.0906 ms
+2025-07-14 11:12:32.437 +07:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 154.2579 ms
+2025-07-14 11:12:46.037 +07:00 [INF] HTTP OPTIONS /api/v1/account/get-info responded 204 in 4.0645 ms
+2025-07-14 11:12:46.037 +07:00 [INF] HTTP OPTIONS /chatHub/negotiate responded 204 in 0.7486 ms
+2025-07-14 11:12:46.062 +07:00 [INF] HTTP OPTIONS /chatHub/negotiate responded 204 in 0.1257 ms
+2025-07-14 11:12:46.087 +07:00 [INF] HTTP POST /chatHub/negotiate responded 200 in 4.4923 ms
+2025-07-14 11:12:46.087 +07:00 [INF] HTTP POST /chatHub/negotiate responded 200 in 4.4866 ms
+2025-07-14 11:12:46.322 +07:00 [INF] HTTP OPTIONS /api/v1/chat/messages responded 204 in 0.1846 ms
+2025-07-14 11:12:47.240 +07:00 [INF] HTTP GET /api/v1/chat/messages responded 200 in 915.1623 ms
+2025-07-14 11:12:47.318 +07:00 [INF] HTTP GET /api/v1/account/get-info responded 200 in 1235.4009 ms
+2025-07-14 11:12:47.461 +07:00 [INF] HTTP GET /api/v1/chat/messages responded 200 in 64.8545 ms
+2025-07-14 11:12:47.624 +07:00 [INF] HTTP GET /chatHub responded 101 in 1526.7988 ms
+2025-07-14 11:12:47.722 +07:00 [INF] HTTP OPTIONS /chatHub/negotiate responded 204 in 0.0736 ms
+2025-07-14 11:12:47.729 +07:00 [INF] HTTP POST /chatHub/negotiate responded 200 in 0.4159 ms
+2025-07-14 11:12:47.744 +07:00 [INF] HTTP OPTIONS /chatHub/negotiate responded 204 in 0.0773 ms
+2025-07-14 11:12:47.747 +07:00 [INF] HTTP POST /chatHub/negotiate responded 200 in 0.2590 ms
+2025-07-14 11:12:47.758 +07:00 [INF] HTTP GET /api/v1/account/get-info responded 200 in 34.3375 ms
+2025-07-14 11:12:48.046 +07:00 [INF] HTTP GET /api/v1/account/get-info responded 200 in 26.4786 ms
+2025-07-14 11:12:48.079 +07:00 [INF] HTTP GET /api/v1/chat/messages responded 200 in 59.2274 ms
+2025-07-14 11:12:52.197 +07:00 [INF] HTTP OPTIONS /api/v1/chat/create-stream responded 204 in 0.2488 ms
+2025-07-14 11:12:52.445 +07:00 [INF] HTTP POST /api/v1/chat/create-stream responded 200 in 244.2391 ms
+2025-07-14 11:12:52.504 +07:00 [INF] Sending stream chunk to device: ec0e-3c7d-4d3f-8e59-f877bc35685f, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: c7790f99-587c-4e29-96ee-fe2a5cb5837f
+2025-07-14 11:12:52.504 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: c7790f99-587c-4e29-96ee-fe2a5cb5837f
+2025-07-14 11:12:52.779 +07:00 [INF] Sending stream chunk to device: ec0e-3c7d-4d3f-8e59-f877bc35685f, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: c7790f99-587c-4e29-96ee-fe2a5cb5837f
+2025-07-14 11:12:52.780 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: c7790f99-587c-4e29-96ee-fe2a5cb5837f
+2025-07-14 11:12:53.042 +07:00 [INF] Sending stream chunk to device: ec0e-3c7d-4d3f-8e59-f877bc35685f, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: c7790f99-587c-4e29-96ee-fe2a5cb5837f
+2025-07-14 11:12:53.042 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: c7790f99-587c-4e29-96ee-fe2a5cb5837f
+2025-07-14 11:12:53.298 +07:00 [INF] Sending stream chunk to device: ec0e-3c7d-4d3f-8e59-f877bc35685f, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: c7790f99-587c-4e29-96ee-fe2a5cb5837f
+2025-07-14 11:12:53.298 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: c7790f99-587c-4e29-96ee-fe2a5cb5837f
+2025-07-14 11:12:53.543 +07:00 [INF] Sending stream chunk to device: ec0e-3c7d-4d3f-8e59-f877bc35685f, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: c7790f99-587c-4e29-96ee-fe2a5cb5837f
+2025-07-14 11:12:53.543 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: c7790f99-587c-4e29-96ee-fe2a5cb5837f
+2025-07-14 11:12:53.792 +07:00 [INF] Sending stream chunk to device: ec0e-3c7d-4d3f-8e59-f877bc35685f, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: c7790f99-587c-4e29-96ee-fe2a5cb5837f
+2025-07-14 11:12:53.792 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: c7790f99-587c-4e29-96ee-fe2a5cb5837f
+2025-07-14 11:12:54.038 +07:00 [INF] Sending stream chunk to device: ec0e-3c7d-4d3f-8e59-f877bc35685f, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: c7790f99-587c-4e29-96ee-fe2a5cb5837f
+2025-07-14 11:12:54.038 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: c7790f99-587c-4e29-96ee-fe2a5cb5837f
+2025-07-14 11:12:54.284 +07:00 [INF] Sending stream chunk to device: ec0e-3c7d-4d3f-8e59-f877bc35685f, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: c7790f99-587c-4e29-96ee-fe2a5cb5837f
+2025-07-14 11:12:54.284 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: c7790f99-587c-4e29-96ee-fe2a5cb5837f
+2025-07-14 11:12:54.545 +07:00 [INF] Sending stream chunk to device: ec0e-3c7d-4d3f-8e59-f877bc35685f, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: c7790f99-587c-4e29-96ee-fe2a5cb5837f
+2025-07-14 11:12:54.545 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: c7790f99-587c-4e29-96ee-fe2a5cb5837f
+2025-07-14 11:12:54.795 +07:00 [INF] Sending stream chunk to device: ec0e-3c7d-4d3f-8e59-f877bc35685f, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: c7790f99-587c-4e29-96ee-fe2a5cb5837f
+2025-07-14 11:12:54.795 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: c7790f99-587c-4e29-96ee-fe2a5cb5837f
+2025-07-14 11:12:55.045 +07:00 [INF] Sending stream chunk to device: ec0e-3c7d-4d3f-8e59-f877bc35685f, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: c7790f99-587c-4e29-96ee-fe2a5cb5837f
+2025-07-14 11:12:55.045 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: c7790f99-587c-4e29-96ee-fe2a5cb5837f
+2025-07-14 11:12:55.292 +07:00 [INF] Sending stream chunk to device: ec0e-3c7d-4d3f-8e59-f877bc35685f, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: c7790f99-587c-4e29-96ee-fe2a5cb5837f
+2025-07-14 11:12:55.293 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: c7790f99-587c-4e29-96ee-fe2a5cb5837f
+2025-07-14 11:12:55.536 +07:00 [INF] Sending stream chunk to device: ec0e-3c7d-4d3f-8e59-f877bc35685f, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: c7790f99-587c-4e29-96ee-fe2a5cb5837f
+2025-07-14 11:12:55.536 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: c7790f99-587c-4e29-96ee-fe2a5cb5837f
+2025-07-14 11:12:55.785 +07:00 [INF] Sending stream chunk to device: ec0e-3c7d-4d3f-8e59-f877bc35685f, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: c7790f99-587c-4e29-96ee-fe2a5cb5837f
+2025-07-14 11:12:55.785 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: c7790f99-587c-4e29-96ee-fe2a5cb5837f
+2025-07-14 11:12:56.036 +07:00 [INF] Sending stream complete to device: ec0e-3c7d-4d3f-8e59-f877bc35685f, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: c7790f99-587c-4e29-96ee-fe2a5cb5837f
+2025-07-14 11:12:56.036 +07:00 [INF] Sending stream complete to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: c7790f99-587c-4e29-96ee-fe2a5cb5837f
+2025-07-14 11:13:05.681 +07:00 [INF] HTTP OPTIONS /api/v1/account/get-info responded 204 in 0.1892 ms
+2025-07-14 11:13:05.702 +07:00 [INF] HTTP GET /api/v1/account/get-info responded 200 in 17.3682 ms
+2025-07-14 11:13:30.260 +07:00 [INF] HTTP OPTIONS /api/v1/account/get-info responded 204 in 0.3396 ms
+2025-07-14 11:13:30.282 +07:00 [INF] HTTP GET /api/v1/account/get-info responded 200 in 17.9372 ms
+2025-07-14 11:13:30.665 +07:00 [INF] HTTP GET /api/v1/account/get-info responded 200 in 24.8568 ms
+2025-07-14 11:13:31.305 +07:00 [INF] HTTP OPTIONS /chatHub/negotiate responded 204 in 0.1188 ms
+2025-07-14 11:13:31.317 +07:00 [INF] HTTP POST /chatHub/negotiate responded 401 in 4.1303 ms
+2025-07-14 11:13:31.343 +07:00 [INF] HTTP GET /chatHub responded 101 in 43534.7894 ms
+2025-07-14 11:13:31.611 +07:00 [INF] HTTP OPTIONS /chatHub/negotiate responded 204 in 0.2088 ms
+2025-07-14 11:13:31.614 +07:00 [INF] HTTP POST /chatHub/negotiate responded 401 in 0.3804 ms
+2025-07-14 11:13:31.732 +07:00 [INF] HTTP OPTIONS /chatHub/negotiate responded 204 in 0.0897 ms
+2025-07-14 11:13:31.735 +07:00 [INF] HTTP POST /chatHub/negotiate responded 401 in 0.1830 ms
+2025-07-14 11:13:32.922 +07:00 [INF] HTTP OPTIONS /api/v1/auth/login responded 204 in 0.2234 ms
+2025-07-14 11:13:33.093 +07:00 [INF] HTTP POST /api/v1/auth/login responded 200 in 169.0497 ms
+2025-07-14 11:13:33.119 +07:00 [INF] HTTP OPTIONS /chatHub/negotiate responded 204 in 0.0972 ms
+2025-07-14 11:13:33.122 +07:00 [INF] HTTP POST /chatHub/negotiate responded 200 in 0.3011 ms
+2025-07-14 11:13:33.135 +07:00 [INF] HTTP GET /api/v1/account/get-info responded 200 in 14.8425 ms
+2025-07-14 11:13:36.161 +07:00 [INF] HTTP OPTIONS /api/v1/account/get-info responded 204 in 0.2204 ms
+2025-07-14 11:13:36.183 +07:00 [INF] HTTP GET /api/v1/account/get-info responded 200 in 19.6387 ms
+2025-07-14 11:13:37.409 +07:00 [INF] HTTP GET /api/v1/account/get-info responded 200 in 16.9143 ms
+2025-07-14 11:13:37.770 +07:00 [INF] HTTP OPTIONS /api/v1/chat/history responded 204 in 0.0747 ms
+2025-07-14 11:13:37.772 +07:00 [INF] HTTP OPTIONS /api/v1/chat/messages responded 204 in 0.1619 ms
+2025-07-14 11:13:37.792 +07:00 [INF] HTTP GET /api/v1/account/get-info responded 200 in 22.2439 ms
+2025-07-14 11:13:37.794 +07:00 [WRN] The query uses the 'Distinct' operator after applying an ordering. If there are any row limiting operation used before 'Distinct' and after ordering then ordering will be used for it. Ordering(s) will be erased after 'Distinct' and results afterwards would be unordered.
+2025-07-14 11:13:37.823 +07:00 [INF] HTTP GET /api/v1/chat/messages responded 200 in 47.4469 ms
+2025-07-14 11:13:37.836 +07:00 [INF] HTTP GET /api/v1/chat/history responded 200 in 51.1724 ms
+2025-07-14 11:13:41.485 +07:00 [INF] HTTP OPTIONS /api/v1/chat/create-stream responded 204 in 0.1766 ms
+2025-07-14 11:13:41.598 +07:00 [INF] HTTP POST /api/v1/chat/create-stream responded 200 in 110.2013 ms
+2025-07-14 11:13:41.647 +07:00 [INF] Sending stream chunk to device: ec0e-3c7d-4d3f-8e59-f877bc35685f, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: bda5b23a-e75c-4c21-9a09-0293726a6977
+2025-07-14 11:13:41.647 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: bda5b23a-e75c-4c21-9a09-0293726a6977
+2025-07-14 11:13:41.919 +07:00 [INF] Sending stream chunk to device: ec0e-3c7d-4d3f-8e59-f877bc35685f, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: bda5b23a-e75c-4c21-9a09-0293726a6977
+2025-07-14 11:13:41.919 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: bda5b23a-e75c-4c21-9a09-0293726a6977
+2025-07-14 11:13:42.188 +07:00 [INF] Sending stream chunk to device: ec0e-3c7d-4d3f-8e59-f877bc35685f, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: bda5b23a-e75c-4c21-9a09-0293726a6977
+2025-07-14 11:13:42.188 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: bda5b23a-e75c-4c21-9a09-0293726a6977
+2025-07-14 11:13:42.450 +07:00 [INF] Sending stream chunk to device: ec0e-3c7d-4d3f-8e59-f877bc35685f, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: bda5b23a-e75c-4c21-9a09-0293726a6977
+2025-07-14 11:13:42.450 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: bda5b23a-e75c-4c21-9a09-0293726a6977
+2025-07-14 11:13:42.710 +07:00 [INF] Sending stream chunk to device: ec0e-3c7d-4d3f-8e59-f877bc35685f, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: bda5b23a-e75c-4c21-9a09-0293726a6977
+2025-07-14 11:13:42.710 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: bda5b23a-e75c-4c21-9a09-0293726a6977
+2025-07-14 11:13:42.979 +07:00 [INF] Sending stream chunk to device: ec0e-3c7d-4d3f-8e59-f877bc35685f, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: bda5b23a-e75c-4c21-9a09-0293726a6977
+2025-07-14 11:13:42.979 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: bda5b23a-e75c-4c21-9a09-0293726a6977
+2025-07-14 11:13:43.239 +07:00 [INF] Sending stream chunk to device: ec0e-3c7d-4d3f-8e59-f877bc35685f, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: bda5b23a-e75c-4c21-9a09-0293726a6977
+2025-07-14 11:13:43.239 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: bda5b23a-e75c-4c21-9a09-0293726a6977
+2025-07-14 11:13:43.498 +07:00 [INF] Sending stream chunk to device: ec0e-3c7d-4d3f-8e59-f877bc35685f, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: bda5b23a-e75c-4c21-9a09-0293726a6977
+2025-07-14 11:13:43.498 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: bda5b23a-e75c-4c21-9a09-0293726a6977
+2025-07-14 11:13:43.778 +07:00 [INF] Sending stream chunk to device: ec0e-3c7d-4d3f-8e59-f877bc35685f, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: bda5b23a-e75c-4c21-9a09-0293726a6977
+2025-07-14 11:13:43.778 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: bda5b23a-e75c-4c21-9a09-0293726a6977
+2025-07-14 11:13:44.039 +07:00 [INF] Sending stream chunk to device: ec0e-3c7d-4d3f-8e59-f877bc35685f, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: bda5b23a-e75c-4c21-9a09-0293726a6977
+2025-07-14 11:13:44.039 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: bda5b23a-e75c-4c21-9a09-0293726a6977
+2025-07-14 11:13:44.302 +07:00 [INF] Sending stream chunk to device: ec0e-3c7d-4d3f-8e59-f877bc35685f, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: bda5b23a-e75c-4c21-9a09-0293726a6977
+2025-07-14 11:13:44.302 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: bda5b23a-e75c-4c21-9a09-0293726a6977
+2025-07-14 11:13:44.564 +07:00 [INF] Sending stream chunk to device: ec0e-3c7d-4d3f-8e59-f877bc35685f, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: bda5b23a-e75c-4c21-9a09-0293726a6977
+2025-07-14 11:13:44.565 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: bda5b23a-e75c-4c21-9a09-0293726a6977
+2025-07-14 11:13:44.825 +07:00 [INF] Sending stream chunk to device: ec0e-3c7d-4d3f-8e59-f877bc35685f, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: bda5b23a-e75c-4c21-9a09-0293726a6977
+2025-07-14 11:13:44.825 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: bda5b23a-e75c-4c21-9a09-0293726a6977
+2025-07-14 11:13:45.081 +07:00 [INF] Sending stream chunk to device: ec0e-3c7d-4d3f-8e59-f877bc35685f, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: bda5b23a-e75c-4c21-9a09-0293726a6977
+2025-07-14 11:13:45.081 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: bda5b23a-e75c-4c21-9a09-0293726a6977
+2025-07-14 11:13:45.327 +07:00 [INF] Sending stream complete to device: ec0e-3c7d-4d3f-8e59-f877bc35685f, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: bda5b23a-e75c-4c21-9a09-0293726a6977
+2025-07-14 11:13:45.327 +07:00 [INF] Sending stream complete to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: bda5b23a-e75c-4c21-9a09-0293726a6977
+2025-07-14 11:21:43.567 +07:00 [INF] HTTP OPTIONS /api/v1/account/get-info responded 204 in 0.1883 ms
+2025-07-14 11:21:43.643 +07:00 [INF] HTTP GET /api/v1/account/get-info responded 200 in 71.7578 ms
+2025-07-14 11:21:44.075 +07:00 [INF] HTTP GET /api/v1/account/get-info responded 200 in 20.9946 ms
+2025-07-14 11:21:47.348 +07:00 [INF] HTTP GET /api/v1/account/get-info responded 200 in 15.5563 ms
+2025-07-14 11:21:47.462 +07:00 [INF] HTTP GET /chatHub responded 101 in 494326.8940 ms
+2025-07-14 11:21:47.768 +07:00 [INF] HTTP OPTIONS /chatHub/negotiate responded 204 in 0.1174 ms
+2025-07-14 11:21:47.771 +07:00 [INF] HTTP POST /chatHub/negotiate responded 200 in 0.3192 ms
+2025-07-14 11:21:47.788 +07:00 [INF] HTTP GET /api/v1/account/get-info responded 200 in 18.7249 ms
+2025-07-14 11:21:47.876 +07:00 [INF] HTTP OPTIONS /chatHub/negotiate responded 204 in 0.0811 ms
+2025-07-14 11:21:47.876 +07:00 [INF] HTTP GET /chatHub responded 101 in 7.9160 ms
+2025-07-14 11:21:47.881 +07:00 [INF] HTTP POST /chatHub/negotiate responded 200 in 0.3275 ms
+2025-07-14 11:21:48.066 +07:00 [INF] HTTP OPTIONS /api/v1/chat/messages responded 204 in 0.1934 ms
+2025-07-14 11:21:48.084 +07:00 [INF] HTTP GET /api/v1/account/get-info responded 200 in 17.0701 ms
+2025-07-14 11:21:48.166 +07:00 [INF] HTTP GET /api/v1/chat/messages responded 200 in 96.3537 ms
+2025-07-14 11:22:40.439 +07:00 [INF] HTTP OPTIONS /api/v1/chat/messages responded 204 in 0.1464 ms
+2025-07-14 11:22:40.440 +07:00 [INF] HTTP OPTIONS /api/v1/account/get-info responded 204 in 0.1670 ms
+2025-07-14 11:22:40.460 +07:00 [INF] HTTP GET /api/v1/account/get-info responded 200 in 15.9066 ms
+2025-07-14 11:22:40.502 +07:00 [INF] HTTP GET /api/v1/chat/messages responded 200 in 57.7993 ms
+2025-07-14 11:22:41.037 +07:00 [INF] HTTP GET /api/v1/account/get-info responded 200 in 20.0466 ms
+2025-07-14 11:22:41.065 +07:00 [INF] HTTP GET /api/v1/chat/messages responded 200 in 48.0518 ms
+2025-07-14 11:22:43.015 +07:00 [INF] HTTP GET /api/v1/account/get-info responded 200 in 18.1935 ms
+2025-07-14 11:22:43.049 +07:00 [INF] HTTP GET /api/v1/chat/messages responded 200 in 52.0897 ms
+2025-07-14 11:22:44.158 +07:00 [INF] HTTP GET /api/v1/account/get-info responded 200 in 17.4246 ms
+2025-07-14 11:22:44.206 +07:00 [INF] HTTP GET /chatHub responded 101 in 56313.4291 ms
+2025-07-14 11:22:44.288 +07:00 [INF] HTTP GET /api/v1/chat/messages responded 200 in 147.3219 ms
+2025-07-14 11:22:44.451 +07:00 [INF] HTTP OPTIONS /chatHub/negotiate responded 204 in 0.0661 ms
+2025-07-14 11:22:44.460 +07:00 [INF] HTTP POST /chatHub/negotiate responded 200 in 0.2360 ms
+2025-07-14 11:22:44.476 +07:00 [INF] HTTP OPTIONS /chatHub/negotiate responded 204 in 0.0904 ms
+2025-07-14 11:22:44.478 +07:00 [INF] HTTP GET /api/v1/account/get-info responded 200 in 18.0289 ms
+2025-07-14 11:22:44.482 +07:00 [INF] HTTP POST /chatHub/negotiate responded 200 in 0.1999 ms
+2025-07-14 11:22:44.768 +07:00 [INF] HTTP GET /api/v1/account/get-info responded 200 in 16.6610 ms
+2025-07-14 11:22:44.803 +07:00 [INF] HTTP GET /api/v1/chat/messages responded 200 in 51.9183 ms
+2025-07-14 11:22:48.653 +07:00 [INF] HTTP OPTIONS /api/v1/chat/create responded 204 in 0.1153 ms
+2025-07-14 11:22:48.723 +07:00 [INF] HttpClient timeout adjusted to: 600 seconds
+2025-07-14 11:22:48.723 +07:00 [INF] DrugConsultationService configured with HttpClient timeout: 600 seconds
+2025-07-14 11:22:48.723 +07:00 [INF] HttpClient timeout adjusted to: 600 seconds
+2025-07-14 11:22:48.723 +07:00 [INF] SessionService configured with HttpClient timeout: 600 seconds
+2025-07-14 11:22:48.818 +07:00 [INF] Calling Drug consultation API: http://192.168.1.7:8888/api/v1/drug-consultation with timeout: "00:10:00"
+2025-07-14 11:22:48.818 +07:00 [INF] Request: {
+  "session_id": "5d1c9ea5-3b82-4c32-ae4f-a349ce03d045",
+  "image_paths": [],
+  "text": "4",
+  "target_lang": "vi",
+  "personal_info": {
+    "demographics": {
+      "date_of_birth": "",
+      "gender": "other",
+      "weight_kg": 0,
+      "height_cm": 0,
+      "pregnancy_breastfeeding": {
+        "is_pregnant": false,
+        "is_breastfeeding": false,
+        "gestational_week": 0
+      }
+    },
+    "medical_history": {
+      "current_chronic_conditions": [],
+      "past_surgeries": [],
+      "family_genetic_conditions": [],
+      "significant_past_conditions": []
+    },
+    "allergies_and_intolerances": {
+      "drug_allergies": [],
+      "food_allergies": [],
+      "other_allergies": [],
+      "intolerances": []
+    },
+    "current_medications": {
+      "regular_medications": [],
+      "supplements_vitamins": [],
+      "herbal_or_traditional": []
+    },
+    "organ_function": {
+      "liver": {
+        "status": "normal",
+        "alt": 0,
+        "ast": 0
+      },
+      "kidney": {
+        "egfr": 0,
+        "status": "normal"
+      },
+      "digestive_issues": []
+    },
+    "lifestyle": {
+      "diet": "balanced diet",
+      "physical_activity_level": "moderate",
+      "smoking_status": "never",
+      "alcohol_consumption": "none",
+      "sleep": {
+        "average_hours": 7,
+        "quality": "good"
+      }
+    },
+    "special_info": {
+      "blood_type": "Unknown",
+      "immunity_status": [],
+      "cultural_restrictions": "none"
+    }
+  },
+  "model": "gpt-4.1-nano-2025-04-14",
+  "provider_type": "openai",
+  "enable_thinking": true
+}
+2025-07-14 11:22:51.039 +07:00 [INF] Response: {
+  "Version": "1.1",
+  "Content": {
+    "Headers": [
+      {
+        "Key": "Content-Length",
+        "Value": [
+          "206"
+        ]
+      },
+      {
+        "Key": "Content-Type",
+        "Value": [
+          "application/json"
+        ]
+      }
+    ]
+  },
+  "StatusCode": 200,
+  "ReasonPhrase": "OK",
+  "Headers": [
+    {
+      "Key": "Date",
+      "Value": [
+        "Mon, 14 Jul 2025 04:22:48 GMT"
+      ]
+    },
+    {
+      "Key": "Server",
+      "Value": [
+        "uvicorn"
+      ]
+    }
+  ],
+  "TrailingHeaders": [],
+  "RequestMessage": {
+    "Version": "1.1",
+    "VersionPolicy": 0,
+    "Content": {
+      "Headers": [
+        {
+          "Key": "Content-Type",
+          "Value": [
+            "application/json; charset=utf-8"
+          ]
+        },
+        {
+          "Key": "Content-Length",
+          "Value": [
+            "1568"
+          ]
+        }
+      ]
+    },
+    "Method": {
+      "Method": "POST"
+    },
+    "RequestUri": "http://192.168.1.7:8888/api/v1/drug-consultation",
+    "Headers": [
+      {
+        "Key": "X-API-Key",
+        "Value": [
+          "think_lVTRTclE1UNxmTDF9GjNavhx8ogarqJztkQPrsDV"
+        ]
+      },
+      {
+        "Key": "traceparent",
+        "Value": [
+          "00-a9a69d2d0f62bbb7c55e3f6ee1720f04-d886d86f07d54931-00"
+        ]
+      }
+    ],
+    "Properties": {},
+    "Options": {}
+  },
+  "IsSuccessStatusCode": true
+}
+2025-07-14 11:22:51.039 +07:00 [INF] Response Content: {"status":"Success","message":"Drug consultation complete","data":{"ocr_text":[],"consultation":"Bạn có muốn hỏi về loại thuốc nào hoặc cần tư vấn về điều trị gì không? 😊"}}
+2025-07-14 11:22:51.041 +07:00 [INF] Drug consultation API call successful
+2025-07-14 11:22:51.136 +07:00 [INF] User 88 is online via SignalR
+2025-07-14 11:22:51.137 +07:00 [INF] Sending message to: Chat_ec0e-3c7d-4d3f-8e59-f877bc35685f
+2025-07-14 11:22:51.137 +07:00 [INF] User 88 is online via SignalR
+2025-07-14 11:22:51.137 +07:00 [INF] Sending message to: Chat_c6b39435-1369-4a1b-aca1-d0259155da24
+2025-07-14 11:22:51.140 +07:00 [INF] HTTP POST /api/v1/chat/create responded 200 in 2485.2191 ms
+2025-07-14 11:23:02.325 +07:00 [INF] HTTP OPTIONS /api/v1/account/get-info responded 204 in 0.1027 ms
+2025-07-14 11:23:02.325 +07:00 [INF] HTTP OPTIONS /api/v1/chat/messages responded 204 in 0.0551 ms
+2025-07-14 11:23:02.342 +07:00 [INF] HTTP GET /api/v1/account/get-info responded 200 in 15.0873 ms
+2025-07-14 11:23:02.366 +07:00 [INF] HTTP GET /api/v1/chat/messages responded 200 in 38.7420 ms
+2025-07-14 11:23:23.503 +07:00 [INF] Server thinh-modern-15-h-c13m:263167:2b989a1c caught stopping signal...
+2025-07-14 11:23:23.503 +07:00 [INF] Server thinh-modern-15-h-c13m:263167:e7f5a555 caught stopping signal...
+2025-07-14 11:23:23.503 +07:00 [INF] Server thinh-modern-15-h-c13m:263167:61880991 caught stopping signal...
+2025-07-14 11:23:23.503 +07:00 [INF] Server thinh-modern-15-h-c13m:263167:0d946af2 caught stopping signal...
+2025-07-14 11:23:23.504 +07:00 [INF] Server thinh-modern-15-h-c13m:263167:2b989a1c All dispatchers stopped
+2025-07-14 11:23:23.504 +07:00 [INF] Server thinh-modern-15-h-c13m:263167:e7f5a555 All dispatchers stopped
+2025-07-14 11:23:23.504 +07:00 [INF] Server thinh-modern-15-h-c13m:263167:0d946af2 All dispatchers stopped
+2025-07-14 11:23:23.505 +07:00 [INF] Server thinh-modern-15-h-c13m:263167:61880991 All dispatchers stopped
+2025-07-14 11:23:23.519 +07:00 [INF] Server thinh-modern-15-h-c13m:263167:0d946af2 successfully reported itself as stopped in 13.3653 ms
+2025-07-14 11:23:23.519 +07:00 [INF] Server thinh-modern-15-h-c13m:263167:0d946af2 has been stopped in total 15.6849 ms
+2025-07-14 11:23:23.520 +07:00 [INF] Server thinh-modern-15-h-c13m:263167:e7f5a555 successfully reported itself as stopped in 14.4551 ms
+2025-07-14 11:23:23.520 +07:00 [INF] Server thinh-modern-15-h-c13m:263167:61880991 successfully reported itself as stopped in 14.4347 ms
+2025-07-14 11:23:23.520 +07:00 [INF] Server thinh-modern-15-h-c13m:263167:2b989a1c successfully reported itself as stopped in 14.4706 ms
+2025-07-14 11:23:23.520 +07:00 [INF] Server thinh-modern-15-h-c13m:263167:e7f5a555 has been stopped in total 17.0354 ms
+2025-07-14 11:23:23.520 +07:00 [INF] Server thinh-modern-15-h-c13m:263167:2b989a1c has been stopped in total 17.4114 ms
+2025-07-14 11:23:23.520 +07:00 [INF] Server thinh-modern-15-h-c13m:263167:61880991 has been stopped in total 16.9887 ms
+2025-07-14 11:23:23.530 +07:00 [INF] HTTP GET /chatHub responded 101 in 38977.4554 ms
+2025-07-14 11:33:32.367 +07:00 [INF] DB tables already exist. Exit install
+2025-07-14 11:33:32.492 +07:00 [INF] Starting Hangfire Server using job storage: 'Server: 14.225.220.56@wayjet_system_hangfire'
+2025-07-14 11:33:32.493 +07:00 [INF] Using the following options for SQL Server job storage:
+2025-07-14 11:33:32.493 +07:00 [INF]     Queue poll interval: 00:00:15.
+2025-07-14 11:33:32.493 +07:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 1
+    Listening queues: 'llm_queue'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-07-14 11:33:32.499 +07:00 [INF] Starting Hangfire Server using job storage: 'Server: 14.225.220.56@wayjet_system_hangfire'
+2025-07-14 11:33:32.499 +07:00 [INF] Using the following options for SQL Server job storage:
+2025-07-14 11:33:32.499 +07:00 [INF]     Queue poll interval: 00:00:15.
+2025-07-14 11:33:32.499 +07:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 2
+    Listening queues: 'email_queue'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-07-14 11:33:32.500 +07:00 [INF] Starting Hangfire Server using job storage: 'Server: 14.225.220.56@wayjet_system_hangfire'
+2025-07-14 11:33:32.500 +07:00 [INF] Using the following options for SQL Server job storage:
+2025-07-14 11:33:32.500 +07:00 [INF]     Queue poll interval: 00:00:15.
+2025-07-14 11:33:32.500 +07:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 5
+    Listening queues: 'sync_queue'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-07-14 11:33:32.500 +07:00 [INF] Starting Hangfire Server using job storage: 'Server: 14.225.220.56@wayjet_system_hangfire'
+2025-07-14 11:33:32.500 +07:00 [INF] Using the following options for SQL Server job storage:
+2025-07-14 11:33:32.500 +07:00 [INF]     Queue poll interval: 00:00:15.
+2025-07-14 11:33:32.500 +07:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 5
+    Listening queues: 'function_queue'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-07-14 11:33:32.615 +07:00 [INF] Server thinh-modern-15-h-c13m:272137:7d5ef182 successfully announced in 110.3907 ms
+2025-07-14 11:33:32.615 +07:00 [INF] Server thinh-modern-15-h-c13m:272137:9ad3e59e successfully announced in 110.3932 ms
+2025-07-14 11:33:32.615 +07:00 [INF] Server thinh-modern-15-h-c13m:272137:f0285743 successfully announced in 110.3976 ms
+2025-07-14 11:33:32.615 +07:00 [INF] Server thinh-modern-15-h-c13m:272137:c934dc7d successfully announced in 110.3897 ms
+2025-07-14 11:33:32.618 +07:00 [INF] Server thinh-modern-15-h-c13m:272137:7d5ef182 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-07-14 11:33:32.618 +07:00 [INF] Server thinh-modern-15-h-c13m:272137:f0285743 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-07-14 11:33:32.618 +07:00 [INF] Server thinh-modern-15-h-c13m:272137:9ad3e59e is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-07-14 11:33:32.618 +07:00 [INF] Server thinh-modern-15-h-c13m:272137:c934dc7d is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-07-14 11:33:32.621 +07:00 [INF] Server thinh-modern-15-h-c13m:272137:9ad3e59e all the dispatchers started
+2025-07-14 11:33:32.621 +07:00 [INF] Server thinh-modern-15-h-c13m:272137:f0285743 all the dispatchers started
+2025-07-14 11:33:32.622 +07:00 [INF] Server thinh-modern-15-h-c13m:272137:c934dc7d all the dispatchers started
+2025-07-14 11:33:32.622 +07:00 [INF] Server thinh-modern-15-h-c13m:272137:7d5ef182 all the dispatchers started
+2025-07-14 11:37:02.838 +07:00 [INF] DB tables already exist. Exit install
+2025-07-14 11:37:02.951 +07:00 [INF] Starting Hangfire Server using job storage: 'Server: 14.225.220.56@wayjet_system_hangfire'
+2025-07-14 11:37:02.951 +07:00 [INF] Using the following options for SQL Server job storage:
+2025-07-14 11:37:02.951 +07:00 [INF]     Queue poll interval: 00:00:15.
+2025-07-14 11:37:02.951 +07:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 1
+    Listening queues: 'llm_queue'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-07-14 11:37:02.957 +07:00 [INF] Starting Hangfire Server using job storage: 'Server: 14.225.220.56@wayjet_system_hangfire'
+2025-07-14 11:37:02.957 +07:00 [INF] Using the following options for SQL Server job storage:
+2025-07-14 11:37:02.957 +07:00 [INF]     Queue poll interval: 00:00:15.
+2025-07-14 11:37:02.957 +07:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 2
+    Listening queues: 'email_queue'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-07-14 11:37:02.957 +07:00 [INF] Starting Hangfire Server using job storage: 'Server: 14.225.220.56@wayjet_system_hangfire'
+2025-07-14 11:37:02.957 +07:00 [INF] Using the following options for SQL Server job storage:
+2025-07-14 11:37:02.957 +07:00 [INF]     Queue poll interval: 00:00:15.
+2025-07-14 11:37:02.957 +07:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 5
+    Listening queues: 'sync_queue'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-07-14 11:37:02.958 +07:00 [INF] Starting Hangfire Server using job storage: 'Server: 14.225.220.56@wayjet_system_hangfire'
+2025-07-14 11:37:02.958 +07:00 [INF] Using the following options for SQL Server job storage:
+2025-07-14 11:37:02.958 +07:00 [INF]     Queue poll interval: 00:00:15.
+2025-07-14 11:37:02.958 +07:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 5
+    Listening queues: 'function_queue'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-07-14 11:37:03.051 +07:00 [INF] Server thinh-modern-15-h-c13m:274327:3457c4bc successfully announced in 90.3509 ms
+2025-07-14 11:37:03.051 +07:00 [INF] Server thinh-modern-15-h-c13m:274327:20d18cc3 successfully announced in 90.5135 ms
+2025-07-14 11:37:03.051 +07:00 [INF] Server thinh-modern-15-h-c13m:274327:8711118b successfully announced in 90.5183 ms
+2025-07-14 11:37:03.051 +07:00 [INF] Server thinh-modern-15-h-c13m:274327:88f5b834 successfully announced in 90.5144 ms
+2025-07-14 11:37:03.054 +07:00 [INF] Server thinh-modern-15-h-c13m:274327:88f5b834 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-07-14 11:37:03.054 +07:00 [INF] Server thinh-modern-15-h-c13m:274327:3457c4bc is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-07-14 11:37:03.054 +07:00 [INF] Server thinh-modern-15-h-c13m:274327:20d18cc3 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-07-14 11:37:03.054 +07:00 [INF] Server thinh-modern-15-h-c13m:274327:8711118b is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-07-14 11:37:03.057 +07:00 [INF] Server thinh-modern-15-h-c13m:274327:88f5b834 all the dispatchers started
+2025-07-14 11:37:03.057 +07:00 [INF] Server thinh-modern-15-h-c13m:274327:8711118b all the dispatchers started
+2025-07-14 11:37:03.058 +07:00 [INF] Server thinh-modern-15-h-c13m:274327:3457c4bc all the dispatchers started
+2025-07-14 11:37:03.058 +07:00 [INF] Server thinh-modern-15-h-c13m:274327:20d18cc3 all the dispatchers started
+2025-07-14 11:37:35.035 +07:00 [INF] HTTP GET /api/v1/health responded 404 in 26.2460 ms
+2025-07-14 11:37:51.197 +07:00 [INF] Server thinh-modern-15-h-c13m:274327:88f5b834 caught stopping signal...
+2025-07-14 11:37:51.198 +07:00 [INF] Server thinh-modern-15-h-c13m:274327:8711118b caught stopping signal...
+2025-07-14 11:37:51.198 +07:00 [INF] Server thinh-modern-15-h-c13m:274327:3457c4bc caught stopping signal...
+2025-07-14 11:37:51.198 +07:00 [INF] Server thinh-modern-15-h-c13m:274327:20d18cc3 caught stopping signal...
+2025-07-14 11:37:51.198 +07:00 [INF] Server thinh-modern-15-h-c13m:274327:88f5b834 All dispatchers stopped
+2025-07-14 11:37:51.199 +07:00 [INF] Server thinh-modern-15-h-c13m:274327:3457c4bc All dispatchers stopped
+2025-07-14 11:37:51.199 +07:00 [INF] Server thinh-modern-15-h-c13m:274327:20d18cc3 All dispatchers stopped
+2025-07-14 11:37:51.199 +07:00 [INF] Server thinh-modern-15-h-c13m:274327:8711118b All dispatchers stopped
+2025-07-14 11:37:51.219 +07:00 [INF] Server thinh-modern-15-h-c13m:274327:3457c4bc successfully reported itself as stopped in 18.8614 ms
+2025-07-14 11:37:51.219 +07:00 [INF] Server thinh-modern-15-h-c13m:274327:3457c4bc has been stopped in total 20.9991 ms
+2025-07-14 11:37:51.222 +07:00 [INF] Server thinh-modern-15-h-c13m:274327:8711118b successfully reported itself as stopped in 22.2946 ms
+2025-07-14 11:37:51.222 +07:00 [INF] Server thinh-modern-15-h-c13m:274327:88f5b834 successfully reported itself as stopped in 22.294 ms
+2025-07-14 11:37:51.222 +07:00 [INF] Server thinh-modern-15-h-c13m:274327:20d18cc3 successfully reported itself as stopped in 22.2923 ms
+2025-07-14 11:37:51.222 +07:00 [INF] Server thinh-modern-15-h-c13m:274327:88f5b834 has been stopped in total 24.9581 ms
+2025-07-14 11:37:51.222 +07:00 [INF] Server thinh-modern-15-h-c13m:274327:8711118b has been stopped in total 24.5725 ms
+2025-07-14 11:37:51.222 +07:00 [INF] Server thinh-modern-15-h-c13m:274327:20d18cc3 has been stopped in total 24.21 ms
+2025-07-14 11:38:04.941 +07:00 [INF] DB tables already exist. Exit install
+2025-07-14 11:38:05.065 +07:00 [INF] Starting Hangfire Server using job storage: 'Server: 14.225.220.56@wayjet_system_hangfire'
+2025-07-14 11:38:05.065 +07:00 [INF] Using the following options for SQL Server job storage:
+2025-07-14 11:38:05.066 +07:00 [INF]     Queue poll interval: 00:00:15.
+2025-07-14 11:38:05.066 +07:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 1
+    Listening queues: 'llm_queue'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-07-14 11:38:05.072 +07:00 [INF] Starting Hangfire Server using job storage: 'Server: 14.225.220.56@wayjet_system_hangfire'
+2025-07-14 11:38:05.072 +07:00 [INF] Using the following options for SQL Server job storage:
+2025-07-14 11:38:05.072 +07:00 [INF]     Queue poll interval: 00:00:15.
+2025-07-14 11:38:05.072 +07:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 2
+    Listening queues: 'email_queue'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-07-14 11:38:05.072 +07:00 [INF] Starting Hangfire Server using job storage: 'Server: 14.225.220.56@wayjet_system_hangfire'
+2025-07-14 11:38:05.072 +07:00 [INF] Using the following options for SQL Server job storage:
+2025-07-14 11:38:05.073 +07:00 [INF]     Queue poll interval: 00:00:15.
+2025-07-14 11:38:05.073 +07:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 5
+    Listening queues: 'sync_queue'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-07-14 11:38:05.073 +07:00 [INF] Starting Hangfire Server using job storage: 'Server: 14.225.220.56@wayjet_system_hangfire'
+2025-07-14 11:38:05.073 +07:00 [INF] Using the following options for SQL Server job storage:
+2025-07-14 11:38:05.073 +07:00 [INF]     Queue poll interval: 00:00:15.
+2025-07-14 11:38:05.073 +07:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 5
+    Listening queues: 'function_queue'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-07-14 11:38:05.166 +07:00 [INF] Server thinh-modern-15-h-c13m:275083:a9e2e01a successfully announced in 89.1643 ms
+2025-07-14 11:38:05.166 +07:00 [INF] Server thinh-modern-15-h-c13m:275083:9a6c21b2 successfully announced in 88.6997 ms
+2025-07-14 11:38:05.166 +07:00 [INF] Server thinh-modern-15-h-c13m:275083:bfba9320 successfully announced in 88.7124 ms
+2025-07-14 11:38:05.166 +07:00 [INF] Server thinh-modern-15-h-c13m:275083:523636a4 successfully announced in 88.6937 ms
+2025-07-14 11:38:05.168 +07:00 [INF] Server thinh-modern-15-h-c13m:275083:523636a4 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-07-14 11:38:05.168 +07:00 [INF] Server thinh-modern-15-h-c13m:275083:a9e2e01a is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-07-14 11:38:05.168 +07:00 [INF] Server thinh-modern-15-h-c13m:275083:bfba9320 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-07-14 11:38:05.168 +07:00 [INF] Server thinh-modern-15-h-c13m:275083:9a6c21b2 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-07-14 11:38:05.171 +07:00 [INF] Server thinh-modern-15-h-c13m:275083:523636a4 all the dispatchers started
+2025-07-14 11:38:05.172 +07:00 [INF] Server thinh-modern-15-h-c13m:275083:a9e2e01a all the dispatchers started
+2025-07-14 11:38:05.173 +07:00 [INF] Server thinh-modern-15-h-c13m:275083:9a6c21b2 all the dispatchers started
+2025-07-14 11:38:05.173 +07:00 [INF] Server thinh-modern-15-h-c13m:275083:bfba9320 all the dispatchers started
+2025-07-14 11:38:05.955 +07:00 [INF] HTTP GET /swagger/index.html responded 200 in 57.7604 ms
+2025-07-14 11:38:05.979 +07:00 [INF] HTTP GET /swagger/index.js responded 200 in 1.9356 ms
+2025-07-14 11:38:06.155 +07:00 [INF] HTTP GET /swagger/favicon-32x32.png responded 304 in 1.7447 ms
+2025-07-14 11:38:06.320 +07:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 182.0128 ms
+2025-07-14 11:38:07.228 +07:00 [INF] HTTP OPTIONS /api/v1/chat/messages responded 204 in 3.2554 ms
+2025-07-14 11:38:07.228 +07:00 [INF] HTTP OPTIONS /api/v1/account/get-info responded 204 in 5.7716 ms
+2025-07-14 11:38:08.237 +07:00 [INF] HTTP GET /api/v1/chat/messages responded 200 in 978.8012 ms
+2025-07-14 11:38:08.330 +07:00 [INF] HTTP GET /api/v1/account/get-info responded 200 in 1071.7515 ms
+2025-07-14 11:38:09.863 +07:00 [INF] HTTP GET /api/v1/account/get-info responded 200 in 54.9426 ms
+2025-07-14 11:38:09.889 +07:00 [INF] HTTP GET /api/v1/chat/messages responded 200 in 81.7356 ms
+2025-07-14 11:38:12.254 +07:00 [INF] HTTP OPTIONS /api/v1/chat/create-stream responded 204 in 0.5418 ms
+2025-07-14 11:38:12.532 +07:00 [INF] HTTP POST /api/v1/chat/create-stream responded 200 in 275.3565 ms
+2025-07-14 11:38:12.604 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 911e2024-c6ee-4a95-8caf-4b524914d76a
+2025-07-14 11:38:12.604 +07:00 [INF] Attempting to send to deviceId: c6b39435-1369-4a1b-aca1-d0259155da24
+2025-07-14 11:38:12.605 +07:00 [INF] Stream chunk sent successfully to device: c6b39435-1369-4a1b-aca1-d0259155da24
+2025-07-14 11:38:12.605 +07:00 [INF] Stream chunk also sent to group: Chat_48bdf865-0256-432d-856b-276b5f786a1f
+2025-07-14 11:38:12.854 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 911e2024-c6ee-4a95-8caf-4b524914d76a
+2025-07-14 11:38:12.854 +07:00 [INF] Attempting to send to deviceId: c6b39435-1369-4a1b-aca1-d0259155da24
+2025-07-14 11:38:12.854 +07:00 [INF] Stream chunk sent successfully to device: c6b39435-1369-4a1b-aca1-d0259155da24
+2025-07-14 11:38:12.854 +07:00 [INF] Stream chunk also sent to group: Chat_48bdf865-0256-432d-856b-276b5f786a1f
+2025-07-14 11:38:13.116 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 911e2024-c6ee-4a95-8caf-4b524914d76a
+2025-07-14 11:38:13.117 +07:00 [INF] Attempting to send to deviceId: c6b39435-1369-4a1b-aca1-d0259155da24
+2025-07-14 11:38:13.117 +07:00 [INF] Stream chunk sent successfully to device: c6b39435-1369-4a1b-aca1-d0259155da24
+2025-07-14 11:38:13.117 +07:00 [INF] Stream chunk also sent to group: Chat_48bdf865-0256-432d-856b-276b5f786a1f
+2025-07-14 11:38:13.391 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 911e2024-c6ee-4a95-8caf-4b524914d76a
+2025-07-14 11:38:13.391 +07:00 [INF] Attempting to send to deviceId: c6b39435-1369-4a1b-aca1-d0259155da24
+2025-07-14 11:38:13.391 +07:00 [INF] Stream chunk sent successfully to device: c6b39435-1369-4a1b-aca1-d0259155da24
+2025-07-14 11:38:13.391 +07:00 [INF] Stream chunk also sent to group: Chat_48bdf865-0256-432d-856b-276b5f786a1f
+2025-07-14 11:38:13.663 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 911e2024-c6ee-4a95-8caf-4b524914d76a
+2025-07-14 11:38:13.663 +07:00 [INF] Attempting to send to deviceId: c6b39435-1369-4a1b-aca1-d0259155da24
+2025-07-14 11:38:13.663 +07:00 [INF] Stream chunk sent successfully to device: c6b39435-1369-4a1b-aca1-d0259155da24
+2025-07-14 11:38:13.663 +07:00 [INF] Stream chunk also sent to group: Chat_48bdf865-0256-432d-856b-276b5f786a1f
+2025-07-14 11:38:13.942 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 911e2024-c6ee-4a95-8caf-4b524914d76a
+2025-07-14 11:38:13.943 +07:00 [INF] Attempting to send to deviceId: c6b39435-1369-4a1b-aca1-d0259155da24
+2025-07-14 11:38:13.943 +07:00 [INF] Stream chunk sent successfully to device: c6b39435-1369-4a1b-aca1-d0259155da24
+2025-07-14 11:38:13.943 +07:00 [INF] Stream chunk also sent to group: Chat_48bdf865-0256-432d-856b-276b5f786a1f
+2025-07-14 11:38:14.203 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 911e2024-c6ee-4a95-8caf-4b524914d76a
+2025-07-14 11:38:14.203 +07:00 [INF] Attempting to send to deviceId: c6b39435-1369-4a1b-aca1-d0259155da24
+2025-07-14 11:38:14.203 +07:00 [INF] Stream chunk sent successfully to device: c6b39435-1369-4a1b-aca1-d0259155da24
+2025-07-14 11:38:14.203 +07:00 [INF] Stream chunk also sent to group: Chat_48bdf865-0256-432d-856b-276b5f786a1f
+2025-07-14 11:38:14.465 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 911e2024-c6ee-4a95-8caf-4b524914d76a
+2025-07-14 11:38:14.465 +07:00 [INF] Attempting to send to deviceId: c6b39435-1369-4a1b-aca1-d0259155da24
+2025-07-14 11:38:14.465 +07:00 [INF] Stream chunk sent successfully to device: c6b39435-1369-4a1b-aca1-d0259155da24
+2025-07-14 11:38:14.465 +07:00 [INF] Stream chunk also sent to group: Chat_48bdf865-0256-432d-856b-276b5f786a1f
+2025-07-14 11:38:14.736 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 911e2024-c6ee-4a95-8caf-4b524914d76a
+2025-07-14 11:38:14.737 +07:00 [INF] Attempting to send to deviceId: c6b39435-1369-4a1b-aca1-d0259155da24
+2025-07-14 11:38:14.737 +07:00 [INF] Stream chunk sent successfully to device: c6b39435-1369-4a1b-aca1-d0259155da24
+2025-07-14 11:38:14.737 +07:00 [INF] Stream chunk also sent to group: Chat_48bdf865-0256-432d-856b-276b5f786a1f
+2025-07-14 11:38:14.998 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 911e2024-c6ee-4a95-8caf-4b524914d76a
+2025-07-14 11:38:14.998 +07:00 [INF] Attempting to send to deviceId: c6b39435-1369-4a1b-aca1-d0259155da24
+2025-07-14 11:38:14.998 +07:00 [INF] Stream chunk sent successfully to device: c6b39435-1369-4a1b-aca1-d0259155da24
+2025-07-14 11:38:14.998 +07:00 [INF] Stream chunk also sent to group: Chat_48bdf865-0256-432d-856b-276b5f786a1f
+2025-07-14 11:38:15.264 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 911e2024-c6ee-4a95-8caf-4b524914d76a
+2025-07-14 11:38:15.264 +07:00 [INF] Attempting to send to deviceId: c6b39435-1369-4a1b-aca1-d0259155da24
+2025-07-14 11:38:15.264 +07:00 [INF] Stream chunk sent successfully to device: c6b39435-1369-4a1b-aca1-d0259155da24
+2025-07-14 11:38:15.264 +07:00 [INF] Stream chunk also sent to group: Chat_48bdf865-0256-432d-856b-276b5f786a1f
+2025-07-14 11:38:15.526 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 911e2024-c6ee-4a95-8caf-4b524914d76a
+2025-07-14 11:38:15.527 +07:00 [INF] Attempting to send to deviceId: c6b39435-1369-4a1b-aca1-d0259155da24
+2025-07-14 11:38:15.527 +07:00 [INF] Stream chunk sent successfully to device: c6b39435-1369-4a1b-aca1-d0259155da24
+2025-07-14 11:38:15.527 +07:00 [INF] Stream chunk also sent to group: Chat_48bdf865-0256-432d-856b-276b5f786a1f
+2025-07-14 11:38:15.789 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 911e2024-c6ee-4a95-8caf-4b524914d76a
+2025-07-14 11:38:15.790 +07:00 [INF] Attempting to send to deviceId: c6b39435-1369-4a1b-aca1-d0259155da24
+2025-07-14 11:38:15.790 +07:00 [INF] Stream chunk sent successfully to device: c6b39435-1369-4a1b-aca1-d0259155da24
+2025-07-14 11:38:15.790 +07:00 [INF] Stream chunk also sent to group: Chat_48bdf865-0256-432d-856b-276b5f786a1f
+2025-07-14 11:38:16.052 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 911e2024-c6ee-4a95-8caf-4b524914d76a
+2025-07-14 11:38:16.052 +07:00 [INF] Attempting to send to deviceId: c6b39435-1369-4a1b-aca1-d0259155da24
+2025-07-14 11:38:16.052 +07:00 [INF] Stream chunk sent successfully to device: c6b39435-1369-4a1b-aca1-d0259155da24
+2025-07-14 11:38:16.052 +07:00 [INF] Stream chunk also sent to group: Chat_48bdf865-0256-432d-856b-276b5f786a1f
+2025-07-14 11:38:16.310 +07:00 [INF] Sending stream complete to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 911e2024-c6ee-4a95-8caf-4b524914d76a
+2025-07-14 11:38:56.702 +07:00 [INF] Server thinh-modern-15-h-c13m:275083:523636a4 caught stopping signal...
+2025-07-14 11:38:56.704 +07:00 [INF] Server thinh-modern-15-h-c13m:275083:a9e2e01a caught stopping signal...
+2025-07-14 11:38:56.704 +07:00 [INF] Server thinh-modern-15-h-c13m:275083:9a6c21b2 caught stopping signal...
+2025-07-14 11:38:56.704 +07:00 [INF] Server thinh-modern-15-h-c13m:275083:bfba9320 caught stopping signal...
+2025-07-14 11:38:56.706 +07:00 [INF] Server thinh-modern-15-h-c13m:275083:523636a4 All dispatchers stopped
+2025-07-14 11:38:56.706 +07:00 [INF] Server thinh-modern-15-h-c13m:275083:bfba9320 All dispatchers stopped
+2025-07-14 11:38:56.706 +07:00 [INF] Server thinh-modern-15-h-c13m:275083:a9e2e01a All dispatchers stopped
+2025-07-14 11:38:56.709 +07:00 [INF] Server thinh-modern-15-h-c13m:275083:9a6c21b2 All dispatchers stopped
+2025-07-14 11:38:56.726 +07:00 [INF] Server thinh-modern-15-h-c13m:275083:a9e2e01a successfully reported itself as stopped in 19.1782 ms
+2025-07-14 11:38:56.726 +07:00 [INF] Server thinh-modern-15-h-c13m:275083:bfba9320 successfully reported itself as stopped in 19.1737 ms
+2025-07-14 11:38:56.727 +07:00 [INF] Server thinh-modern-15-h-c13m:275083:a9e2e01a has been stopped in total 22.7574 ms
+2025-07-14 11:38:56.726 +07:00 [INF] Server thinh-modern-15-h-c13m:275083:9a6c21b2 successfully reported itself as stopped in 16.7491 ms
+2025-07-14 11:38:56.726 +07:00 [INF] Server thinh-modern-15-h-c13m:275083:523636a4 successfully reported itself as stopped in 19.1836 ms
+2025-07-14 11:38:56.727 +07:00 [INF] Server thinh-modern-15-h-c13m:275083:bfba9320 has been stopped in total 22.0468 ms
+2025-07-14 11:38:56.727 +07:00 [INF] Server thinh-modern-15-h-c13m:275083:9a6c21b2 has been stopped in total 22.7087 ms
+2025-07-14 11:38:56.727 +07:00 [INF] Server thinh-modern-15-h-c13m:275083:523636a4 has been stopped in total 23.4481 ms
+2025-07-14 11:40:46.448 +07:00 [INF] DB tables already exist. Exit install
+2025-07-14 11:40:46.614 +07:00 [INF] Starting Hangfire Server using job storage: 'Server: 14.225.220.56@wayjet_system_hangfire'
+2025-07-14 11:40:46.615 +07:00 [INF] Using the following options for SQL Server job storage:
+2025-07-14 11:40:46.615 +07:00 [INF]     Queue poll interval: 00:00:15.
+2025-07-14 11:40:46.615 +07:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 1
+    Listening queues: 'llm_queue'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-07-14 11:40:46.621 +07:00 [INF] Starting Hangfire Server using job storage: 'Server: 14.225.220.56@wayjet_system_hangfire'
+2025-07-14 11:40:46.621 +07:00 [INF] Using the following options for SQL Server job storage:
+2025-07-14 11:40:46.621 +07:00 [INF]     Queue poll interval: 00:00:15.
+2025-07-14 11:40:46.621 +07:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 2
+    Listening queues: 'email_queue'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-07-14 11:40:46.622 +07:00 [INF] Starting Hangfire Server using job storage: 'Server: 14.225.220.56@wayjet_system_hangfire'
+2025-07-14 11:40:46.622 +07:00 [INF] Using the following options for SQL Server job storage:
+2025-07-14 11:40:46.622 +07:00 [INF]     Queue poll interval: 00:00:15.
+2025-07-14 11:40:46.622 +07:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 5
+    Listening queues: 'sync_queue'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-07-14 11:40:46.622 +07:00 [INF] Starting Hangfire Server using job storage: 'Server: 14.225.220.56@wayjet_system_hangfire'
+2025-07-14 11:40:46.622 +07:00 [INF] Using the following options for SQL Server job storage:
+2025-07-14 11:40:46.622 +07:00 [INF]     Queue poll interval: 00:00:15.
+2025-07-14 11:40:46.622 +07:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 5
+    Listening queues: 'function_queue'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-07-14 11:40:46.725 +07:00 [INF] Server thinh-modern-15-h-c13m:276653:a93cf595 successfully announced in 97.6632 ms
+2025-07-14 11:40:46.727 +07:00 [INF] Server thinh-modern-15-h-c13m:276653:1f78be8d successfully announced in 99.5628 ms
+2025-07-14 11:40:46.727 +07:00 [INF] Server thinh-modern-15-h-c13m:276653:810bbdf2 successfully announced in 99.5516 ms
+2025-07-14 11:40:46.727 +07:00 [INF] Server thinh-modern-15-h-c13m:276653:a393e5ae successfully announced in 99.5987 ms
+2025-07-14 11:40:46.728 +07:00 [INF] Server thinh-modern-15-h-c13m:276653:1f78be8d is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-07-14 11:40:46.728 +07:00 [INF] Server thinh-modern-15-h-c13m:276653:810bbdf2 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-07-14 11:40:46.728 +07:00 [INF] Server thinh-modern-15-h-c13m:276653:a93cf595 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-07-14 11:40:46.728 +07:00 [INF] Server thinh-modern-15-h-c13m:276653:a393e5ae is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-07-14 11:40:46.731 +07:00 [INF] Server thinh-modern-15-h-c13m:276653:a93cf595 all the dispatchers started
+2025-07-14 11:40:46.732 +07:00 [INF] Server thinh-modern-15-h-c13m:276653:a393e5ae all the dispatchers started
+2025-07-14 11:40:46.733 +07:00 [INF] Server thinh-modern-15-h-c13m:276653:1f78be8d all the dispatchers started
+2025-07-14 11:40:46.733 +07:00 [INF] Server thinh-modern-15-h-c13m:276653:810bbdf2 all the dispatchers started
+2025-07-14 11:40:46.752 +07:00 [INF] 4 servers were removed due to timeout
+2025-07-14 11:40:46.793 +07:00 [INF] HTTP OPTIONS /chatHub/negotiate responded 204 in 37.9495 ms
+2025-07-14 11:40:46.855 +07:00 [INF] HTTP POST /chatHub/negotiate responded 200 in 16.3228 ms
+2025-07-14 11:40:46.908 +07:00 [INF] HTTP OPTIONS /api/v1/chat/messages responded 204 in 3.9312 ms
+2025-07-14 11:40:47.622 +07:00 [INF] HTTP OPTIONS /api/v1/account/get-info responded 204 in 0.3650 ms
+2025-07-14 11:40:48.064 +07:00 [INF] HTTP GET /api/v1/chat/messages responded 200 in 1153.7844 ms
+2025-07-14 11:40:48.131 +07:00 [INF] HTTP GET /api/v1/account/get-info responded 200 in 505.8879 ms
+2025-07-14 11:40:51.963 +07:00 [INF] HTTP OPTIONS /api/v1/chat/create-stream responded 204 in 0.3786 ms
+2025-07-14 11:40:52.205 +07:00 [INF] HTTP POST /api/v1/chat/create-stream responded 200 in 239.9230 ms
+2025-07-14 11:40:52.248 +07:00 [INF] Sending stream chunk to device: nkpiMbCKIvXaK25yfofmvQ, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 0d734806-fe18-4505-901c-99b3d98ec7e3
+2025-07-14 11:40:52.250 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 0d734806-fe18-4505-901c-99b3d98ec7e3
+2025-07-14 11:40:52.500 +07:00 [INF] Sending stream chunk to device: nkpiMbCKIvXaK25yfofmvQ, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 0d734806-fe18-4505-901c-99b3d98ec7e3
+2025-07-14 11:40:52.500 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 0d734806-fe18-4505-901c-99b3d98ec7e3
+2025-07-14 11:40:52.755 +07:00 [INF] Sending stream chunk to device: nkpiMbCKIvXaK25yfofmvQ, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 0d734806-fe18-4505-901c-99b3d98ec7e3
+2025-07-14 11:40:52.756 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 0d734806-fe18-4505-901c-99b3d98ec7e3
+2025-07-14 11:40:53.006 +07:00 [INF] Sending stream chunk to device: nkpiMbCKIvXaK25yfofmvQ, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 0d734806-fe18-4505-901c-99b3d98ec7e3
+2025-07-14 11:40:53.007 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 0d734806-fe18-4505-901c-99b3d98ec7e3
+2025-07-14 11:40:53.255 +07:00 [INF] Sending stream chunk to device: nkpiMbCKIvXaK25yfofmvQ, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 0d734806-fe18-4505-901c-99b3d98ec7e3
+2025-07-14 11:40:53.255 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 0d734806-fe18-4505-901c-99b3d98ec7e3
+2025-07-14 11:40:53.501 +07:00 [INF] Sending stream chunk to device: nkpiMbCKIvXaK25yfofmvQ, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 0d734806-fe18-4505-901c-99b3d98ec7e3
+2025-07-14 11:40:53.501 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 0d734806-fe18-4505-901c-99b3d98ec7e3
+2025-07-14 11:40:53.752 +07:00 [INF] Sending stream chunk to device: nkpiMbCKIvXaK25yfofmvQ, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 0d734806-fe18-4505-901c-99b3d98ec7e3
+2025-07-14 11:40:53.752 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 0d734806-fe18-4505-901c-99b3d98ec7e3
+2025-07-14 11:40:54.005 +07:00 [INF] Sending stream chunk to device: nkpiMbCKIvXaK25yfofmvQ, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 0d734806-fe18-4505-901c-99b3d98ec7e3
+2025-07-14 11:40:54.005 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 0d734806-fe18-4505-901c-99b3d98ec7e3
+2025-07-14 11:40:54.251 +07:00 [INF] Sending stream chunk to device: nkpiMbCKIvXaK25yfofmvQ, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 0d734806-fe18-4505-901c-99b3d98ec7e3
+2025-07-14 11:40:54.252 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 0d734806-fe18-4505-901c-99b3d98ec7e3
+2025-07-14 11:40:54.500 +07:00 [INF] Sending stream chunk to device: nkpiMbCKIvXaK25yfofmvQ, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 0d734806-fe18-4505-901c-99b3d98ec7e3
+2025-07-14 11:40:54.500 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 0d734806-fe18-4505-901c-99b3d98ec7e3
+2025-07-14 11:40:54.747 +07:00 [INF] Sending stream chunk to device: nkpiMbCKIvXaK25yfofmvQ, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 0d734806-fe18-4505-901c-99b3d98ec7e3
+2025-07-14 11:40:54.747 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 0d734806-fe18-4505-901c-99b3d98ec7e3
+2025-07-14 11:40:54.997 +07:00 [INF] Sending stream chunk to device: nkpiMbCKIvXaK25yfofmvQ, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 0d734806-fe18-4505-901c-99b3d98ec7e3
+2025-07-14 11:40:54.997 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 0d734806-fe18-4505-901c-99b3d98ec7e3
+2025-07-14 11:40:55.255 +07:00 [INF] Sending stream chunk to device: nkpiMbCKIvXaK25yfofmvQ, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 0d734806-fe18-4505-901c-99b3d98ec7e3
+2025-07-14 11:40:55.255 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 0d734806-fe18-4505-901c-99b3d98ec7e3
+2025-07-14 11:40:55.504 +07:00 [INF] Sending stream chunk to device: nkpiMbCKIvXaK25yfofmvQ, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 0d734806-fe18-4505-901c-99b3d98ec7e3
+2025-07-14 11:40:55.505 +07:00 [INF] Sending stream chunk to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 0d734806-fe18-4505-901c-99b3d98ec7e3
+2025-07-14 11:40:55.741 +07:00 [INF] Sending stream complete to device: nkpiMbCKIvXaK25yfofmvQ, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 0d734806-fe18-4505-901c-99b3d98ec7e3
+2025-07-14 11:40:55.742 +07:00 [INF] Sending stream complete to device: c6b39435-1369-4a1b-aca1-d0259155da24, chat: 48bdf865-0256-432d-856b-276b5f786a1f, message: 0d734806-fe18-4505-901c-99b3d98ec7e3
+2025-07-14 11:42:24.359 +07:00 [INF] Server thinh-modern-15-h-c13m:276653:a93cf595 caught stopping signal...
+2025-07-14 11:42:24.360 +07:00 [INF] Server thinh-modern-15-h-c13m:276653:a393e5ae caught stopping signal...
+2025-07-14 11:42:24.360 +07:00 [INF] Server thinh-modern-15-h-c13m:276653:1f78be8d caught stopping signal...
+2025-07-14 11:42:24.360 +07:00 [INF] Server thinh-modern-15-h-c13m:276653:810bbdf2 caught stopping signal...
+2025-07-14 11:42:24.361 +07:00 [INF] Server thinh-modern-15-h-c13m:276653:810bbdf2 All dispatchers stopped
+2025-07-14 11:42:24.361 +07:00 [INF] Server thinh-modern-15-h-c13m:276653:a393e5ae All dispatchers stopped
+2025-07-14 11:42:24.361 +07:00 [INF] Server thinh-modern-15-h-c13m:276653:1f78be8d All dispatchers stopped
+2025-07-14 11:42:24.361 +07:00 [INF] Server thinh-modern-15-h-c13m:276653:a93cf595 All dispatchers stopped
+2025-07-14 11:42:24.379 +07:00 [INF] Server thinh-modern-15-h-c13m:276653:810bbdf2 successfully reported itself as stopped in 16.3675 ms
+2025-07-14 11:42:24.379 +07:00 [INF] Server thinh-modern-15-h-c13m:276653:810bbdf2 has been stopped in total 18.4861 ms
+2025-07-14 11:42:24.379 +07:00 [INF] Server thinh-modern-15-h-c13m:276653:1f78be8d successfully reported itself as stopped in 17.0007 ms
+2025-07-14 11:42:24.379 +07:00 [INF] Server thinh-modern-15-h-c13m:276653:1f78be8d has been stopped in total 19.2423 ms
+2025-07-14 11:42:24.380 +07:00 [INF] Server thinh-modern-15-h-c13m:276653:a93cf595 successfully reported itself as stopped in 17.3791 ms
+2025-07-14 11:42:24.380 +07:00 [INF] Server thinh-modern-15-h-c13m:276653:a393e5ae successfully reported itself as stopped in 17.4011 ms
+2025-07-14 11:42:24.380 +07:00 [INF] Server thinh-modern-15-h-c13m:276653:a93cf595 has been stopped in total 20.0922 ms
+2025-07-14 11:42:24.380 +07:00 [INF] Server thinh-modern-15-h-c13m:276653:a393e5ae has been stopped in total 19.827 ms
+2025-07-14 11:42:24.396 +07:00 [INF] HTTP GET /chatHub responded 101 in 97532.8558 ms

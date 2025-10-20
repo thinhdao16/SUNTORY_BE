@@ -1,0 +1,16 @@
+/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.Application/bin/Debug/net8.0/CoreV2.Application.deps.json
+/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.Application/bin/Debug/net8.0/CoreV2.Application.dll
+/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.Application/bin/Debug/net8.0/CoreV2.Application.pdb
+/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.Application/bin/Debug/net8.0/CoreV2.Domain.dll
+/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.Application/bin/Debug/net8.0/CoreV2.Domain.pdb
+/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.Application/obj/Debug/net8.0/CoreV2.Application.csproj.AssemblyReference.cache
+/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.Application/obj/Debug/net8.0/CoreV2.Application.GeneratedMSBuildEditorConfig.editorconfig
+/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.Application/obj/Debug/net8.0/CoreV2.Application.AssemblyInfoInputs.cache
+/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.Application/obj/Debug/net8.0/CoreV2.Application.AssemblyInfo.cs
+/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.Application/obj/Debug/net8.0/CoreV2.Application.csproj.CoreCompileInputs.cache
+/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.Application/obj/Debug/net8.0/CoreV2.Application.sourcelink.json
+/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.Application/obj/Debug/net8.0/CoreV2.A.3D59D731.Up2Date
+/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.Application/obj/Debug/net8.0/CoreV2.Application.dll
+/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.Application/obj/Debug/net8.0/refint/CoreV2.Application.dll
+/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.Application/obj/Debug/net8.0/CoreV2.Application.pdb
+/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.Application/obj/Debug/net8.0/ref/CoreV2.Application.dll

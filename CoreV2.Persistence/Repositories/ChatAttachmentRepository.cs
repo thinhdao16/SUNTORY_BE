@@ -1,0 +1,17 @@
+using AutoMapper;
+using CoreV2.Application.Repositories;
+using CoreV2.Domain.Entities;
+using CoreV2.Persistence.Contexts;
+using CoreV2.Persistence.Repositories.Base;
+
+namespace CoreV2.Persistence.Repositories
+{
+    public class ChatAttachmentRepository : EFRepository<ChatAttachment>, IChatAttachmentRepository
+    {
+        public ChatAttachmentRepository(CustomDBContext context, IMapper mapper) : base(context, mapper)
+        {
+
+        }
+    }
+}
+

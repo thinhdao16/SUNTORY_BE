@@ -1,0 +1,301 @@
+{
+  "Files": [
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/obj/Debug/net8.0/scopedcss/projectbundle/CoreV2.MVC.bundle.scp.css",
+      "PackagePath": "staticwebassets/CoreV2.MVC.bundle.scp.css"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/css/site.css",
+      "PackagePath": "staticwebassets/css/site.css"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/favicon.ico",
+      "PackagePath": "staticwebassets/favicon.ico"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/ht/data/chat/file/FileChat_a52cfa15-f4fb-4cec-ace4-33af2f3e7d70_133966925514040007.jpg",
+      "PackagePath": "staticwebassets/ht/data/chat/file/FileChat_a52cfa15-f4fb-4cec-ace4-33af2f3e7d70_133966925514040007.jpg"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/ht/data/image/Media_00d74a2b-0630-4b13-b50c-b257ed42b348_133831556977190350.webp",
+      "PackagePath": "staticwebassets/ht/data/image/Media_00d74a2b-0630-4b13-b50c-b257ed42b348_133831556977190350.webp"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/ht/data/image/avatar/Avatar_8616dbf3-c5c0-42fe-b6f5-72fa0d282fb0_133940098021915369.png",
+      "PackagePath": "staticwebassets/ht/data/image/avatar/Avatar_8616dbf3-c5c0-42fe-b6f5-72fa0d282fb0_133940098021915369.png"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/ht/data/image/avatar/Avatar_be2eb8cd-6a5f-4fd8-9aa1-5519ef573751_133830452896638933.png",
+      "PackagePath": "staticwebassets/ht/data/image/avatar/Avatar_be2eb8cd-6a5f-4fd8-9aa1-5519ef573751_133830452896638933.png"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/ht/data/image/avatar/Avatar_d50d9dd3-f549-4500-99a7-966cb5f17596_133830452796006237.png",
+      "PackagePath": "staticwebassets/ht/data/image/avatar/Avatar_d50d9dd3-f549-4500-99a7-966cb5f17596_133830452796006237.png"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/ht/data/image/avatar/Avatar_fb14cbce-2c54-4e79-8507-c16ff12e827f_133831495602864530.png",
+      "PackagePath": "staticwebassets/ht/data/image/avatar/Avatar_fb14cbce-2c54-4e79-8507-c16ff12e827f_133831495602864530.png"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/ht/data/image/health-document/HealthDocuments_630f3186-27e1-4b24-bd47-e7f7b59f9ce0_133940107599731692.pdf",
+      "PackagePath": "staticwebassets/ht/data/image/health-document/HealthDocuments_630f3186-27e1-4b24-bd47-e7f7b59f9ce0_133940107599731692.pdf"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/ht/data/image/health-document/HealthDocuments_edaca9ef-5c0d-4321-8744-0d91a3981862_133940107599664804.pdf",
+      "PackagePath": "staticwebassets/ht/data/image/health-document/HealthDocuments_edaca9ef-5c0d-4321-8744-0d91a3981862_133940107599664804.pdf"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/ht/data/image/organization/Logo_063f5174-6c3c-4007-a99b-766b7a40ddda_133831497160984270.png",
+      "PackagePath": "staticwebassets/ht/data/image/organization/Logo_063f5174-6c3c-4007-a99b-766b7a40ddda_133831497160984270.png"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/ht/data/image/organization/Logo_1ede8993-96b0-4be0-b2fa-5f8cf5a844c1_133833705231012488.jpg",
+      "PackagePath": "staticwebassets/ht/data/image/organization/Logo_1ede8993-96b0-4be0-b2fa-5f8cf5a844c1_133833705231012488.jpg"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/ht/data/image/organization/Logo_e893cd2f-a00d-4c11-8742-34d19f928245_133831474436856110.webp",
+      "PackagePath": "staticwebassets/ht/data/image/organization/Logo_e893cd2f-a00d-4c11-8742-34d19f928245_133831474436856110.webp"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/js/site.js",
+      "PackagePath": "staticwebassets/js/site.js"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/LICENSE",
+      "PackagePath": "staticwebassets/lib/bootstrap"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.css"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.css.map"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.min.css"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.css"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.css"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/css/bootstrap.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.css"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/css/bootstrap.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.css.map"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.min.css"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.min.css.map"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.rtl.css"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.bundle.js"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.esm.js"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.esm.js.map"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.esm.min.js"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/js/bootstrap.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.js"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/js/bootstrap.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.js.map"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/js/bootstrap.min.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.min.js"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/bootstrap/dist/js/bootstrap.min.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.min.js.map"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/jquery-validation/LICENSE.md",
+      "PackagePath": "staticwebassets/lib/jquery-validation/LICENSE.md"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/jquery-validation/dist/additional-methods.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation/dist/additional-methods.js"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/jquery-validation/dist/additional-methods.min.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation/dist/additional-methods.min.js"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/jquery-validation/dist/jquery.validate.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation/dist/jquery.validate.js"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/jquery-validation/dist/jquery.validate.min.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation/dist/jquery.validate.min.js"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/jquery/dist/jquery.js",
+      "PackagePath": "staticwebassets/lib/jquery/dist/jquery.js"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/jquery/dist/jquery.min.js",
+      "PackagePath": "staticwebassets/lib/jquery/dist/jquery.min.js"
+    },
+    {
+      "Id": "/home/thinh/Documents/hong_thai/wayjet_be/CoreV2.MVC/wwwroot/lib/jquery/dist/jquery.min.map",
+      "PackagePath": "staticwebassets/lib/jquery/dist/jquery.min.map"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.CoreV2.MVC.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.build.CoreV2.MVC.props",
+      "PackagePath": "build\\CoreV2.MVC.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.CoreV2.MVC.props",
+      "PackagePath": "buildMultiTargeting\\CoreV2.MVC.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.CoreV2.MVC.props",
+      "PackagePath": "buildTransitive\\CoreV2.MVC.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
